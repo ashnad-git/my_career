@@ -37,6 +37,7 @@ from resumes import (
     nep,
     eaton,
     mena,
+    mishipay,
 )
 
 RESUMES = {
@@ -52,6 +53,7 @@ RESUMES = {
     "nep":              nep.build,
     "eaton":            eaton.build,
     "mena":             mena.build,
+    "mishipay":         mishipay.build,
 }
 
 if __name__ == "__main__":
