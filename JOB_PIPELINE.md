@@ -1,7 +1,7 @@
 # Job Pipeline — Live Applications Tracker
 
 **Purpose:** Every job Claude finds goes here. Ashnad applies. Status tracked every session.  
-**Last Updated:** 2026-08-25  
+**Last Updated:** 2026-09-04  
 **Rule:** Apply to every STRONG FIT and GOOD FIT job within 24 hours of it appearing here.
 
 ---
@@ -23,6 +23,33 @@
 | 🟡 GOOD FIT | Some gap but worth applying — EY brand + M.Sc. covers it | Apply with tailored cover letter |
 | 🟠 STRETCH | Significant experience gap — low conversion but worth volume | Easy Apply only, no cover letter |
 | ❌ NOT SUITABLE | UAE National only / 5+ yrs FP&A / wrong domain | Skip |
+
+---
+
+## ❌ RECLASSIFIED NOT SUITABLE — 2026-09-04 (title auto-tags corrected after reading full JDs)
+
+The harvest pipeline auto-tags "STRONG FIT" from the job **title**, not the JD text. On reading the full JDs, the roles below are hard-gated or mismatched. They have been flipped to ❌ NOT SUITABLE in the batch tables and removed from the apply queue. **Their JDs stay in `jds/` for skill-frequency / portfolio reference only — do not apply.**
+
+| Job | Reason not applicable |
+|---|---|
+| Rakbank — Financial Analyst | UAE National only |
+| Rakbank — Financial Analyst (FP&A) | UAE National only |
+| Al Tayer — Finance Analyst, Retail Finance | CA qualified + 4–5 yrs post-qualification |
+| Bukhatir — FP&A Analyst | CFA Level 1 mandatory |
+| Shamal Holding / Shamal LLC (same JD) | CA/ACCA/CPA + min 5 yrs (duplicate) |
+| PFC Group — Finance Associate | 5 yrs UAE construction/contracting |
+| Gulftainer — Financial Planning Analyst | 5+ yrs FP&A + CA/CFA/MBA (senior) |
+| Elliott Company — Financial Analyst | professional accounting qualification + 4–6 yrs |
+| PCS Gulf — Project Financial Analyst | CS/IS/Engineering degree; IT project-admin role |
+| Vrtual CFO — Finance Associate | CA Final / CA inter required |
+| Greenbull — Junior Financial Analyst | French fluency required |
+| 3C Metal — Junior Financial Controller (VIE) | French VIE graduate programme |
+| Hire Rightt — Financial Analyst, Emarati Talent | Nationality-gated |
+| MTL Human Resources — Junior Finance Associate | 30-working-day temp gig |
+
+**Inflated STRONG → corrected to GOOD (still applicable, kept in pipeline):** Aspen Pharma/Holdings Commercial Finance Analyst (4–5 yrs pharma preferred), STAR Services Budget Analyst + Sr Financial Analyst (Abu Dhabi agency), Fruitful Day Cost Controller (cost, not FP&A), WhiteCrow Infrastructure Finance Analyst (graduate-only 0–2 yrs). Huda Beauty (5–10 yrs) and Client of Michael Page FP&A (4–9 yrs) already sit as STRETCH/GOOD.
+
+**Tailored resumes built 2026-09-04 (hr-audit before → after):** Eaton FP&A Analyst (54 → ~72, stretch), MENA Careers Financial Analyst (48 → ~65, stretch), MishiPay Finance Associate (65 → ~82, strong — full JD fetched). MENA + MishiPay + Eaton PDFs in `resumes/`.
 
 ---
 
@@ -312,7 +339,7 @@
 | 43 | Danube Group | Merchandise Analyst | Indeed (JobSpy) | — | ✅ |
 | 44 | Delivery Hero (InstaShop) | Business Analyst | Indeed (JobSpy) | — | ✅ |
 | 45 | Johnson Controls | iScala Functional Analyst (ERP finance) | Indeed (JobSpy) | — | ✅ |
-| 46 | Al Tayer Group | Finance Analyst – Retail Finance | Bayt / Indeed | BT-75060496 / jk-18a689b7a1730655 | ✅ |
+| 46 | Al Tayer Group | Finance Analyst – Retail Finance | Bayt / Indeed | BT-75060496 / jk-18a689b7a1730655 | ❌ NOT SUITABLE |
 | 47 | Finclutech FZO | Technical Business Analyst | Indeed (JobSpy) | — | ✅ |
 | 48 | Keolis | Performance Analyst | Indeed (JobSpy) | — | ✅ |
 | 49 | Ocean Rubber Factory | Business Analyst (Sharjah) | Naukrigulf | jid-030826001102 | ✅ |
@@ -359,23 +386,23 @@
 
 | # | Fit | Company | Role | Location | Source | URL |
 |---|---|---|---|---|---|---|
-| 1 | ✅ STRONG FIT | 3C METAL | (VIE - Volontariat International en Entreprise) - Junior Financial Controller F/M | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=b9bbdbfc483dd8b7 |
-| 2 | ✅ STRONG FIT | Aspen Pharma Group | Commercial Finance Analyst - Europe & Middle East | Dubai, Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4459003771 |
-| 3 | ✅ STRONG FIT | Fruitful Day | Cost Controller / Junior Accountant | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=599915fcb0675c5c |
-| 4 | ✅ STRONG FIT | Gulftainer | Financial Planning Analyst | Sharjah Emirate, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4443699157 |
-| 5 | ✅ STRONG FIT | Hire Rightt - Executive Search & HR Advisory | Financial Analyst - Emarati Talent. | Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4457699840 |
+| 1 | ❌ NOT SUITABLE | 3C METAL | (VIE - Volontariat International en Entreprise) - Junior Financial Controller F/M | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=b9bbdbfc483dd8b7 |
+| 2 | 🟡 GOOD FIT | Aspen Pharma Group | Commercial Finance Analyst - Europe & Middle East | Dubai, Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4459003771 |
+| 3 | 🟡 GOOD FIT | Fruitful Day | Cost Controller / Junior Accountant | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=599915fcb0675c5c |
+| 4 | ❌ NOT SUITABLE | Gulftainer | Financial Planning Analyst | Sharjah Emirate, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4443699157 |
+| 5 | ❌ NOT SUITABLE | Hire Rightt - Executive Search & HR Advisory | Financial Analyst - Emarati Talent. | Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4457699840 |
 | 6 | ✅ STRONG FIT | MENA Careers | Financial Analyst | Dubai, Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4457736787 |
-| 7 | ✅ STRONG FIT | MTL HUMAN RESOURCES CONSULTANCIES | Junior Finance Associate | Abu Dhabi, AZ, AE | indeed | https://ae.indeed.com/viewjob?jk=ad99d7295164afdb |
-| 8 | ✅ STRONG FIT | PCS Gulf | Project Financial Analyst | Dubai, Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4444746574 |
-| 9 | ✅ STRONG FIT | PFC Group | Finance Associate | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=0cb464872cb56955 |
-| 10 | ✅ STRONG FIT | Rakbank | Financial Analyst | Salary: Not specified | linkedin | https://www.linkedin.com/jobs/view/4436751960 |
-| 11 | ✅ STRONG FIT | Rakbank | Financial Analyst - Financial Planning & Analysis | Salary: Not specified | linkedin | https://www.linkedin.com/jobs/view/4441452471 |
-| 12 | ✅ STRONG FIT | STAR Services | Budget Analyst | Abu Dhabi, AZ, AE | indeed | https://ae.indeed.com/viewjob?jk=af3a7f589feea211 |
-| 13 | ✅ STRONG FIT | STAR Services | Sr.Financial Analyst | Abu Dhabi, AZ, AE | indeed | https://ae.indeed.com/viewjob?jk=9b546f3b34840122 |
-| 14 | ✅ STRONG FIT | Shamal Holding | Associate - Financial Reporting | Dubai, Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4456242086 |
-| 15 | ✅ STRONG FIT | Shamal LLC | Associate - Financial Reporting | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=97867accd5b10614 |
-| 16 | ✅ STRONG FIT | VRTUAL CFO FINANCIAL CONSULTANTS | Finance Associate – CA Final / CA inter with experience | Mussafah, AZ, AE | indeed | https://ae.indeed.com/viewjob?jk=51e17b426578b858 |
-| 17 | ✅ STRONG FIT | WhiteCrow Research | Infrastructure Finance Analyst | Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4457338296 |
+| 7 | ❌ NOT SUITABLE | MTL HUMAN RESOURCES CONSULTANCIES | Junior Finance Associate | Abu Dhabi, AZ, AE | indeed | https://ae.indeed.com/viewjob?jk=ad99d7295164afdb |
+| 8 | ❌ NOT SUITABLE | PCS Gulf | Project Financial Analyst | Dubai, Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4444746574 |
+| 9 | ❌ NOT SUITABLE | PFC Group | Finance Associate | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=0cb464872cb56955 |
+| 10 | ❌ NOT SUITABLE | Rakbank | Financial Analyst | Salary: Not specified | linkedin | https://www.linkedin.com/jobs/view/4436751960 |
+| 11 | ❌ NOT SUITABLE | Rakbank | Financial Analyst - Financial Planning & Analysis | Salary: Not specified | linkedin | https://www.linkedin.com/jobs/view/4441452471 |
+| 12 | 🟡 GOOD FIT | STAR Services | Budget Analyst | Abu Dhabi, AZ, AE | indeed | https://ae.indeed.com/viewjob?jk=af3a7f589feea211 |
+| 13 | 🟡 GOOD FIT | STAR Services | Sr.Financial Analyst | Abu Dhabi, AZ, AE | indeed | https://ae.indeed.com/viewjob?jk=9b546f3b34840122 |
+| 14 | ❌ NOT SUITABLE | Shamal Holding | Associate - Financial Reporting | Dubai, Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4456242086 |
+| 15 | ❌ NOT SUITABLE | Shamal LLC | Associate - Financial Reporting | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=97867accd5b10614 |
+| 16 | ❌ NOT SUITABLE | VRTUAL CFO FINANCIAL CONSULTANTS | Finance Associate – CA Final / CA inter with experience | Mussafah, AZ, AE | indeed | https://ae.indeed.com/viewjob?jk=51e17b426578b858 |
+| 17 | 🟡 GOOD FIT | WhiteCrow Research | Infrastructure Finance Analyst | Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4457338296 |
 | 18 | 🟡 GOOD FIT | ACCA Careers | Senior Financial Analyst | Dubai, Dubai, United Arab Emirates | linkedin | https://www.linkedin.com/jobs/view/4454513219 |
 | 19 | 🟡 GOOD FIT | Accor | Portfolio Revenue Analyst | Dubai, DU, AE | indeed | https://ae.indeed.com/viewjob?jk=26b08758f22acc02 |
 | 20 | 🟡 GOOD FIT | Acwa | Quantity cost Analyst | Salary: Not specified | linkedin | https://www.linkedin.com/jobs/view/4450605034 |
@@ -478,21 +505,21 @@ Today's total: 315 net-new · Archive total: 432 JDs. Split: ~61 core finance-an
 
 | Fit | Company | Role | URL |
 |---|---|---|---|
-| ✅ STRONG FIT | 3C METAL | (VIE - Volontariat International en Entreprise) - Junior Financial Controller F/M | https://ae.indeed.com/viewjob?jk=b9bbdbfc483dd8b7 |
-| ✅ STRONG FIT | Aspen Pharma Group | Commercial Finance Analyst - Europe & Middle East | https://www.linkedin.com/jobs/view/4459003771 |
-| ✅ STRONG FIT | Bukhatir Education Advancement & Management International | FP&A Analyst | https://ae.indeed.com/viewjob?jk=52d2d91cdf988d6c |
-| ✅ STRONG FIT | Gulftainer | Financial Planning Analyst | https://www.linkedin.com/jobs/view/4443699157 |
-| ✅ STRONG FIT | Hire Rightt - Executive Search & HR Advisory | Financial Analyst - Emarati Talent. | https://www.linkedin.com/jobs/view/4457699840 |
+| ❌ NOT SUITABLE | 3C METAL | (VIE - Volontariat International en Entreprise) - Junior Financial Controller F/M | https://ae.indeed.com/viewjob?jk=b9bbdbfc483dd8b7 |
+| 🟡 GOOD FIT | Aspen Pharma Group | Commercial Finance Analyst - Europe & Middle East | https://www.linkedin.com/jobs/view/4459003771 |
+| ❌ NOT SUITABLE | Bukhatir Education Advancement & Management International | FP&A Analyst | https://ae.indeed.com/viewjob?jk=52d2d91cdf988d6c |
+| ❌ NOT SUITABLE | Gulftainer | Financial Planning Analyst | https://www.linkedin.com/jobs/view/4443699157 |
+| ❌ NOT SUITABLE | Hire Rightt - Executive Search & HR Advisory | Financial Analyst - Emarati Talent. | https://www.linkedin.com/jobs/view/4457699840 |
 | ✅ STRONG FIT | MENA Careers | Financial Analyst | https://www.linkedin.com/jobs/view/4457736787 |
-| ✅ STRONG FIT | PCS Gulf | Project Financial Analyst | https://www.linkedin.com/jobs/view/4444746574 |
-| ✅ STRONG FIT | Rakbank | Financial Analyst | https://www.linkedin.com/jobs/view/4436751960 |
-| ✅ STRONG FIT | Rakbank | Financial Analyst - Financial Planning & Analysis | https://www.linkedin.com/jobs/view/4441452471 |
-| ✅ STRONG FIT | STAR Services | Budget Analyst | https://ae.indeed.com/viewjob?jk=af3a7f589feea211 |
-| ✅ STRONG FIT | STAR Services | Sr.Financial Analyst | https://ae.indeed.com/viewjob?jk=9b546f3b34840122 |
-| ✅ STRONG FIT | Shamal Holding | Associate - Financial Reporting | https://www.linkedin.com/jobs/view/4456242086 |
-| ✅ STRONG FIT | Shamal LLC | Associate - Financial Reporting | https://ae.indeed.com/viewjob?jk=97867accd5b10614 |
-| ✅ STRONG FIT | WhiteCrow Research | Infrastructure Finance Analyst | https://www.linkedin.com/jobs/view/4457338296 |
-| ✅ STRONG FIT | مجموعة الطاير | Finance Analyst - Retail Finance - Dubai | https://ae.indeed.com/viewjob?jk=18a689b7a1730655 |
+| ❌ NOT SUITABLE | PCS Gulf | Project Financial Analyst | https://www.linkedin.com/jobs/view/4444746574 |
+| ❌ NOT SUITABLE | Rakbank | Financial Analyst | https://www.linkedin.com/jobs/view/4436751960 |
+| ❌ NOT SUITABLE | Rakbank | Financial Analyst - Financial Planning & Analysis | https://www.linkedin.com/jobs/view/4441452471 |
+| 🟡 GOOD FIT | STAR Services | Budget Analyst | https://ae.indeed.com/viewjob?jk=af3a7f589feea211 |
+| 🟡 GOOD FIT | STAR Services | Sr.Financial Analyst | https://ae.indeed.com/viewjob?jk=9b546f3b34840122 |
+| ❌ NOT SUITABLE | Shamal Holding | Associate - Financial Reporting | https://www.linkedin.com/jobs/view/4456242086 |
+| ❌ NOT SUITABLE | Shamal LLC | Associate - Financial Reporting | https://ae.indeed.com/viewjob?jk=97867accd5b10614 |
+| 🟡 GOOD FIT | WhiteCrow Research | Infrastructure Finance Analyst | https://www.linkedin.com/jobs/view/4457338296 |
+| ❌ NOT SUITABLE | مجموعة الطاير | Finance Analyst - Retail Finance - Dubai | https://ae.indeed.com/viewjob?jk=18a689b7a1730655 |
 | 🟡 GOOD FIT | ACCA Careers | Senior Financial Analyst | https://www.linkedin.com/jobs/view/4454513219 |
 | 🟡 GOOD FIT | Accor | Portfolio Revenue Analyst | https://ae.indeed.com/viewjob?jk=26b08758f22acc02 |
 | 🟡 GOOD FIT | Acwa | Quantity cost Analyst | https://www.linkedin.com/jobs/view/4450605034 |
