@@ -38,6 +38,7 @@ from resumes import (
     eaton,
     mena,
     mishipay,
+    confjr,
 )
 
 RESUMES = {
@@ -54,6 +55,7 @@ RESUMES = {
     "eaton":            eaton.build,
     "mena":             mena.build,
     "mishipay":         mishipay.build,
+    "confjr":           confjr.build,
 }
 
 if __name__ == "__main__":
