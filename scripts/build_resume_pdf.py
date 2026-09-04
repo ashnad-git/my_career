@@ -35,6 +35,7 @@ from resumes import (
     itp,
     greenbull,
     nep,
+    eaton,
 )
 
 RESUMES = {
@@ -48,6 +49,7 @@ RESUMES = {
     "itp":              itp.build,
     "greenbull":        greenbull.build,
     "nep":              nep.build,
+    "eaton":            eaton.build,
 }
 
 if __name__ == "__main__":
