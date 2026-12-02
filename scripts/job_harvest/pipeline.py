@@ -45,6 +45,8 @@ def sig(company, title):
         tn=tn.replace(loc,"")
     return cn+"|"+tn[:22]
 
+from applied import already_applied   # APPLIED_ARCHIVE.md dedup (shared with rank_jobs.py)
+
 def save_state(st):
     json.dump(st, open(STATE,"w"), indent=1)
 
@@ -77,6 +79,10 @@ TITLE_EXCLUDE = [
     "esg","sustainability","audit senior","internal audit","tax manager","valuation",
     "investment analyst","portfolio manager","actuar","payroll","accounts payable","accounts receivable",
 ]
+# Track B (accountant fallback) vs Track A (analyst) title tokens
+ACCT_FAMILY = ["accountant","finance officer","accounts executive","accounts manager"]
+ANALYST_TOKENS = ["analyst","fp&a","fp & a","financial planning","business partner","controller",
+                  "modeller","modeler","financial reporting","management report","finance associate"]
 # desc / title-level hard rejects
 NATIONAL_RE = re.compile(r'uae national|emirati|emiratis?\b|emarati|emiratisation|emiratization|\bvie\b|volontariat\s+international', re.I)
 SENIOR_YEARS = re.compile(r'(minimum|min\.?|at least|over|require[sd]?)?\s*(6|7|8|9|10|11|12|15)\s*\+?\s*years', re.I)
@@ -118,6 +124,9 @@ def classify(title, desc):
         fit="✅ STRONG FIT"; reason=f"direct analyst-title match: {matched[0]}"
     if "junior" in t or "associate" in t or "graduate" in t or "entry" in d[:400]:
         fit="✅ STRONG FIT"; reason="entry/junior finance analyst"
+    # Track B: accountant fallback (added 2026-12-02). Accountant-family titles that are not analyst roles.
+    if any(k in t for k in ACCT_FAMILY) and not any(k in t for k in ANALYST_TOKENS):
+        fit="🟣 FALLBACK"; reason=f"accountant fallback track: {matched[0]}"
     return (fit, reason)
 
 def slug(s):
@@ -198,6 +207,8 @@ SEARCH_TERMS = [
     "accountant","senior accountant","management accountant","general accountant",
     "financial accountant","chief accountant","finance officer","accounts executive",
     "business analyst finance","staff accountant","accounts manager",
+    # Track B additions (2026-12-02)
+    "gl accountant","reporting accountant","accountant dubai","senior management accountant",
 ]
 LOCATIONS = ["Dubai","Abu Dhabi","Sharjah","United Arab Emirates"]
 
@@ -229,7 +240,8 @@ def run_batch(terms, sites, locations, results=40, hours=1000):
                 em=row.get("emails")
                 if em and str(em)!="nan":
                     email_rows.append({"email":em,"company":company,"title":title,"url":url})
-                if not url or url in existing_urls or url in seen_this_run or s in existing_sigs:
+                if (not url or url in existing_urls or url in seen_this_run or s in existing_sigs
+                        or already_applied(company, title)):
                     dup+=1; continue
                 seen_this_run.add(url)
                 res=classify(title, str(row.get("description") or ""))

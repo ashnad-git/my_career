@@ -17,6 +17,11 @@ Notice is being served. Last working day is **2027-01-30**. 16 applications sent
 - **2026-12-02 19:34** — `CLAUDE.md`: Research Parameters updated (deadline 2027-01-30, accountant Track B, three-channel rule where 80/20 posts vs listings applies only inside LinkedIn, Naukrigulf + Indeed at maximum volume).
 - **2026-12-02 19:35** — `PHASE2_MASTER_PLAN.md`: dashboard reset, sprint mode note, learning capped at ~15 min/day.
 
+- **2026-12-02 19:50** — `scripts/job_harvest/build_posts.py`: accountant keywords (Track B), recruiters/owners/founders as valid posters, `TRACK` tag (FP&A / ACCOUNTANT / BOTH), clerical accountant and >35-day-old posts dropped, sort EMAIL > DM > CONNECT then Track A then freshest, humanized drafts (no em dashes, track-aware, "last day 30 Jan"), correct attach paths, env overrides `POSTS_SRC` / `POSTS_OUT` for tests. Tested on a 6-post sample.
+- **2026-12-02 19:52** — `scripts/job_harvest/pipeline.py`: accountant-family roles saved as `🟣 FALLBACK`, 4 extra Track B search terms, dedup against `APPLIED_ARCHIVE.md` via new `scripts/job_harvest/applied.py`. `run_full.py` takes a 3rd `hours_old` arg. `state.json` rebuilt from `jds/`.
+- **2026-12-02 19:54** — `scripts/job_harvest/rank_jobs.py`: Track A / Track B sections, FALLBACK base score, excludes already-applied and NOT SUITABLE roles. `JOB_RANKING.md` regenerated (19 roles left, was 473 stale).
+- **2026-12-02 19:55** — `.claude/commands/job-hunt.md`: sprint context, three-channel rule, Track B filters, `posts` runs first (`all` order: posts, people, emails, jobs, rank), 8 accountant post queries, Naukrigulf accountant slugs.
+
 ### Decisions (Ashnad, 2026-12-02)
 - Archive applied jobs, keep for dedup.
 - Accountant tier: Accountant, Senior/Management/Cost/GL/Financial Accountant, Finance Officer, Accounts Executive. Keep the 5k AED floor. Still reject Junior/Assistant clerical, AP/AR-only.

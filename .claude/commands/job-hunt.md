@@ -11,18 +11,29 @@ You are running Ashnad's **job-hunt pipeline**. Reusable engine lives in `script
 - `emails` — harvest cold-email contacts + drafts
 - `posts` — scrape informal LinkedIn hiring posts (hiring managers/HR saying "DM me / send CV / we're hiring")
 - `rank` — score & tier all saved JDs
-- `all` (default) — jobs → people → emails → posts → rank
+- `all` (default) — **posts → people → emails → jobs → rank** (LinkedIn hiring posts run first)
 
 Create a task list (TaskCreate) for the phases you're about to run, mark in_progress/completed as you go.
 
+## Sprint context (from 2026-12-02)
+Ashnad is serving notice. **Last working day is 2027-01-30**, so every run is about getting interviews fast. Three separate channels:
+1. **LinkedIn: 80% hiring posts (`posts`) / 20% LinkedIn job listings.** The 80/20 applies only inside LinkedIn. Posts are the main daily effort.
+2. **Naukrigulf + Indeed (+ GulfTalent, Bayt via Chrome): their own channel, `jobs` phase. Goal is the maximum number of fit jobs found, not capped by the LinkedIn split.**
+3. **Outreach** (`people`, `emails`): fed by the above. Ashnad sends, Claude never auto-sends.
+
+Two tracks, both harvested every run: **Track A** FP&A / Financial Analyst (primary, tailored CVs) and **Track B** accountant fallback (use the accountant-fallback master CV). Applied jobs are in `APPLIED_ARCHIVE.md` and are never re-saved or re-applied.
+
 ## Profile filters (apply everywhere)
-- **Target:** entry-mid Financial Analyst / FP&A / Finance Analyst / budget / commercial / cost / planning / reporting analyst. Adjacent (user-approved): accountant / senior accountant / management accountant / finance officer / cost accountant. Finance/Assistant Manager = STRETCH.
-- **Reject (never save):** UAE-National / Emirati-only (also `(UAEN)`, "Emarati talent"), 6+ years minimum, Director/Head/Chief/VP, wrong domain (sales/IT/QA/data-eng/credit-risk/marketing/HR/procurement), clerical/junior (Junior/Assistant Accountant, cashier, admin-cum, data-entry, PA-cum-accountant, receptionist), non-UAE location (Egypt/KSA/PNG/etc), sub-5k AED salary bands.
+- **Track A target:** entry-mid Financial Analyst / FP&A / Finance Analyst / budget / commercial / cost / planning / reporting analyst. Finance/Assistant Manager = STRETCH.
+- **Track B target (accountant fallback, added 2026-12-02):** Accountant, Senior Accountant, Management Accountant, Cost Accountant, General Accountant, Financial Accountant, GL Accountant, Reporting Accountant, Finance Officer, Accounts Executive. Rate these `🟣 FALLBACK`. Same 5k AED floor, same national-only and seniority rejects.
+- **Reject (never save):** UAE-National / Emirati-only (also `(UAEN)`, "Emarati talent"), 6+ years minimum, Director/Head/Chief/VP, wrong domain (sales/IT/QA/data-eng/credit-risk/marketing/HR/procurement), clerical/junior (Junior/Assistant Accountant, accounts assistant, AP-only/AR-only clerks, cashier, admin-cum, data-entry, PA-cum-accountant, receptionist), non-UAE location (Egypt/KSA/PNG/etc), sub-5k AED salary bands. Checkpoints in `PENDING.md` say when to relax the accountant filter (12-15: AP/AR and 4k floor; 01-05: drop the 5k floor).
 - **No duplicates:** dedup every new JD against everything already in `jds/` (URL + normalised company|title). Run the dedup scripts after each batch.
 
 ---
 
 ## PHASE: jobs
+
+**Channel 2 (Naukrigulf + Indeed + GulfTalent + Bayt) is separate from the LinkedIn posts effort. Maximise the number of fit jobs found, for both Track A and Track B.** Run a wide first sweep (jobspy `hours` large), then every 2 to 3 days pick up new postings. A small LinkedIn listings pass (the 20%) goes after, not before, the posts phase.
 
 Automated sources first (fast), then browser sources (logged-in, on Ashnad's **Mac** only).
 
@@ -42,7 +53,7 @@ Load browser tools with ToolSearch (one call): `select:mcp__claude-in-chrome__li
 
 **ALWAYS** call `list_connected_browsers` and confirm with the user via AskUserQuestion, then `select_browser` the **macOS / isLocal:true** device — never the Windows work laptop.
 
-**Naukrigulf** (`https://www.naukrigulf.com/<title>-jobs-in-uae`, paginate with `-2`, `-3`, ...): job URL slugs encode title, company, and experience, so classify + dedup from the slug (cheap), then fetch full JDs only for net-new keepers via `get_page_text`. Save with `scripts/job_harvest/save_naukri.py "<url>" "<company>" "<title>" "<fit>" "<loc>" <<<DESC`.
+**Naukrigulf** (`https://www.naukrigulf.com/<title>-jobs-in-uae`, paginate with `-2`, `-3`, ...). Track A slugs: `financial-analyst`, `fp-a-analyst`, `finance-analyst`, `financial-planning-analyst`, `commercial-analyst`, `management-reporting-analyst`, `budget-analyst`, `cost-analyst`. **Track B (accountant fallback) slugs: `accountant`, `senior-accountant`, `management-accountant`, `cost-accountant`, `general-accountant`, `financial-accountant`, `finance-officer`, `accounts-executive`.** Job URL slugs encode title, company, and experience, so classify + dedup from the slug (cheap), then fetch full JDs only for net-new keepers via `get_page_text`. Save with `scripts/job_harvest/save_naukri.py "<url>" "<company>" "<title>" "<fit>" "<loc>" <<<DESC`.
 
 **GulfTalent** (`https://www.gulftalent.com/uae/jobs/title/<title>`): the full JD is server-rendered in `.job-description`, so batch-fetch in-browser with same-origin `fetch()`. Loop ~22 URLs per `javascript_tool` call (CDP times out ~45s), store keepers to `localStorage`. To get JDs to disk, inject them into an `<article id="__dump">` and read via `get_page_text` (which **persists >~110KB outputs to a file** you can parse). Then `scripts/job_harvest/save_gulftalent.py <batch.json>` (dedups by GulfTalent id + company|title, skips national/clerical). Regenerate `scratchpad/jobpipe/archive_keys.json` first for in-browser dedup if needed.
 
@@ -103,9 +114,9 @@ Extract cards with the JS parser (LinkedIn classes are obfuscated — find each 
 
 ---
 
-## PHASE: posts (LinkedIn informal hiring posts)
+## PHASE: posts (LinkedIn informal hiring posts), THE MAIN LINKEDIN EFFORT
 
-Find LinkedIn posts where **Finance Directors, CFOs, FP&A Managers, Heads of Finance, or HR/TA people** have written something like "we're hiring", "send me your CV", "DM me" — NOT formal job postings. These are warm leads that bypass the ATS entirely.
+Find LinkedIn posts where **Finance Directors, CFOs, FP&A / Finance Managers, Heads of Finance, owners and founders, or HR/TA/recruiters** have written something like "we're hiring", "send me your CV", "DM me", "urgent hiring", "walk-in" — NOT formal job postings. These are warm leads that bypass the ATS entirely. Run this phase **first** every session, and cover **both tracks** (FP&A / Financial Analyst and the accountant fallback). Search `datePosted=past-week` first, then `past-month`. Posts older than about 35 days are dropped by `build_posts.py`. Draft outreach follows the humanized rules in CLAUDE.md.
 
 Needs Ashnad's Mac Chrome, logged into LinkedIn. Load browser tools:
 `select:mcp__claude-in-chrome__list_connected_browsers,mcp__claude-in-chrome__select_browser,mcp__claude-in-chrome__tabs_context_mcp,mcp__claude-in-chrome__navigate,mcp__claude-in-chrome__get_page_text,mcp__claude-in-chrome__javascript_tool`
@@ -155,6 +166,19 @@ https://www.linkedin.com/search/results/content/?keywords=%22looking%20for%22%20
 https://www.linkedin.com/search/results/content/?keywords=management%20reporting%20hiring%20Dubai&datePosted=past-month
 https://www.linkedin.com/search/results/content/?keywords=commercial%20finance%20hiring%20UAE&datePosted=past-month
 ```
+
+**Track B (accountant fallback) queries**, run the same way (week first, then month):
+```
+https://www.linkedin.com/search/results/content/?keywords=hiring%20accountant%20Dubai&datePosted=past-week
+https://www.linkedin.com/search/results/content/?keywords=%22senior%20accountant%22%20hiring%20UAE&datePosted=past-week
+https://www.linkedin.com/search/results/content/?keywords=%22management%20accountant%22%20hiring%20UAE&datePosted=past-month
+https://www.linkedin.com/search/results/content/?keywords=%22cost%20accountant%22%20hiring%20Dubai&datePosted=past-month
+https://www.linkedin.com/search/results/content/?keywords=%22finance%20officer%22%20hiring%20UAE&datePosted=past-month
+https://www.linkedin.com/search/results/content/?keywords=accountant%20%22send%20your%20cv%22%20Dubai&datePosted=past-month
+https://www.linkedin.com/search/results/content/?keywords=accountant%20%22urgent%20hiring%22%20UAE&datePosted=past-month
+https://www.linkedin.com/search/results/content/?keywords=%22general%20ledger%22%20accountant%20vacancy%20Dubai&datePosted=past-month
+```
+Also repeat the first two Track A queries with `datePosted=past-week`.
 
 ### Step 2 — Extract post data with JavaScript
 

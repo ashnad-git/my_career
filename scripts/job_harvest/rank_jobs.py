@@ -5,7 +5,9 @@ ERP migration (Tally->Odoo), Python/automation, learning Power BI. Target: entry
 Financial Analyst / FP&A Analyst in Dubai, 5-day week, AED 5k+. Transitioning from
 accounting ops into analytical finance.
 Outputs JOB_RANKING.md (all ranked, tiered) + prints top tier."""
-import os, re, glob, unicodedata as ud
+import os, re, sys, glob, unicodedata as ud
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from applied import already_applied
 JD="/Users/ashnad/my_career/jds"
 OUT="/Users/ashnad/my_career/JOB_RANKING.md"
 
@@ -32,6 +34,7 @@ def score(j):
     fit=j['fit']
     if '✅' in fit or 'STRONG' in fit.upper(): s+=40
     elif '🟡' in fit or 'GOOD' in fit.upper(): s+=25
+    elif '🟣' in fit or 'FALLBACK' in fit.upper(): s+=25
     else: s+=10
     # title relevance
     if re.search(r'\bfp ?& ?a analyst\b|financial planning (and )?analysis analyst|financial analyst\b|finance analyst\b|financial planning analyst', t): s+=32; why.append('core FA/FP&A title')
@@ -40,7 +43,7 @@ def score(j):
     elif re.search(r'finance associate|financial reporting|decision support', t): s+=18; why.append('finance associate')
     elif re.search(r'cost accountant|management accountant', t): s+=12; why.append('cost/mgmt accountant')
     elif re.search(r'financial controller|finance manager', t): s-=6; why.append('senior/mgr title')
-    elif re.search(r'\baccountant\b', t): s+=5; why.append('accountant (adjacent)')
+    elif re.search(r'\baccountant\b|finance officer|accounts executive', t): s+=8; why.append('accountant (fallback track)')
     # seniority
     if 'senior' in t: s-=8
     if re.search(r'\bmanager\b', t): s-=8
@@ -62,7 +65,7 @@ def score(j):
     skills={'budget':3,'forecast':3,'variance':3,'power bi':6,'financial model':4,'erp':4,
             'sap':2,'oracle':2,'tally':4,'odoo':5,'commercial':3,'profitab':3,'month-end':3,
             'management report':3,'dashboard':3,'automation':5,'python':5,'ifrs':2,'p&l':3,
-            'scenario':2,'kpi':2}
+            'scenario':2,'kpi':2,'reconcil':3,'general ledger':3,'vat':2}
     sk=0
     for k,v in skills.items():
         if k in d: sk+=v
@@ -92,6 +95,10 @@ def score(j):
 
 files=glob.glob(os.path.join(JD,'*.md'))
 jobs=[read(f) for f in files]
+# never rank roles already applied to (APPLIED_ARCHIVE.md) or marked NOT SUITABLE
+_before=len(jobs)
+jobs=[j for j in jobs if not already_applied(j['comp'], j['title']) and '❌' not in j['fit'] and 'NOT SUITABLE' not in j['fit'].upper()]
+print(f"Excluded {_before-len(jobs)} already-applied / not-suitable JD files from ranking")
 # dedup by company+title (keep best-scoring)
 seen={}
 for j in jobs:
@@ -100,6 +107,17 @@ for j in jobs:
     if key not in seen or j['score']>seen[key]['score']:
         seen[key]=j
 ranked=sorted(seen.values(), key=lambda x:-x['score'])
+
+# tracks: A = FP&A / Financial Analyst (primary). B = accountant fallback (shown after A).
+ACCT_T=re.compile(r'accountant|finance officer|accounts executive|accounts manager')
+ANALYST_T=re.compile(r'analyst|fp ?& ?a|financial planning|business partner|controller|modell?er')
+def is_fallback(j):
+    ft=j['fit']; tt=norm(j['title'])
+    if '🟣' in ft or 'FALLBACK' in ft.upper(): return True
+    return bool(ACCT_T.search(tt)) and not ANALYST_T.search(tt)
+for j in ranked: j['fallback']=is_fallback(j)
+trackA=[j for j in ranked if not j['fallback']]
+trackB=[j for j in ranked if j['fallback']]
 
 # tiers
 def tier(s):
@@ -110,23 +128,27 @@ def tier(s):
     return 'TIER 5 — Low priority'
 
 lines=['# Job Ranking — All roles scored for Ashnad\'s profile',
-       f'\n**{len(ranked)} unique roles ranked** (deduped from {len(jobs)} JD files). Scored on title relevance, experience band, skill overlap (budgeting/forecasting/Power BI/ERP/automation/commercial), Dubai location, seniority, and negatives (senior/treasury/audit/nationality-gated/non-UAE/sub-5k).\n',
-       '**Apply top-down.** Tier 1–2 = tailor a CV; Tier 3 = master CV; Tier 4 = Easy-Apply volume.\n']
-cur=None
-for i,j in enumerate(ranked,1):
-    tg=tier(j['score'])
-    if tg!=cur:
-        cur=tg; lines.append(f'\n## {tg}\n'); lines.append('| # | Score | Fit | Company | Role | Src | Why | Apply |'); lines.append('|---|---|---|---|---|---|---|---|')
-    url=j['url'] if j['url'].startswith('http') else ''
-    ap=f'[link]({url})' if url else j['src']
-    lines.append(f"| {i} | {j['score']:.0f} | {j['fit']} | {j['comp'][:26].replace('|','/')} | {j['title'][:40].replace('|','/')} | {j['src'][:9]} | {', '.join(j['why'][:3])} | {ap} |")
+       f'\n**{len(ranked)} unique roles ranked** (deduped from {len(jobs)} JD files): **Track A (FP&A / Financial Analyst): {len(trackA)}**, **Track B (accountant fallback): {len(trackB)}**. Scored on title relevance, experience band, skill overlap (budgeting/forecasting/Power BI/ERP/automation/commercial), Dubai location, seniority, and negatives (senior/treasury/audit/nationality-gated/non-UAE/sub-5k).\n',
+       '**Apply top-down, Track A first.** Tier 1–2 = tailor a CV; Tier 3 = master CV; Tier 4 = Easy-Apply volume. Track B uses the accountant-fallback master CV.\n']
+def emit(label, items, start):
+    lines.append(f'\n# {label}\n')
+    cur=None
+    for i,j in enumerate(items,start):
+        tg=tier(j['score'])
+        if tg!=cur:
+            cur=tg; lines.append(f'\n## {tg}\n'); lines.append('| # | Score | Fit | Company | Role | Src | Why | Apply |'); lines.append('|---|---|---|---|---|---|---|---|')
+        url=j['url'] if j['url'].startswith('http') else ''
+        ap=f'[link]({url})' if url else j['src']
+        lines.append(f"| {i} | {j['score']:.0f} | {j['fit']} | {j['comp'][:26].replace('|','/')} | {j['title'][:40].replace('|','/')} | {j['src'][:9]} | {', '.join(j['why'][:3])} | {ap} |")
+emit('TRACK A — FP&A / Financial Analyst (primary)', trackA, 1)
+emit('TRACK B — Accountant fallback', trackB, len(trackA)+1)
 open(OUT,'w',encoding='utf-8').write('\n'.join(lines))
 
 from collections import Counter
 tc=Counter(tier(j['score']) for j in ranked)
-print(f"Ranked {len(ranked)} unique roles (from {len(jobs)} files)")
+print(f"Ranked {len(ranked)} unique roles (from {len(jobs)} files): Track A={len(trackA)}, Track B (accountant fallback)={len(trackB)}")
 for t in ['TIER 1 — Apply first (best fit)','TIER 2 — Strong apply','TIER 3 — Good apply','TIER 4 — Stretch / volume','TIER 5 — Low priority']:
     print(f"  {t}: {tc.get(t,0)}")
 print("\n=== TOP 30 ===")
-for i,j in enumerate(ranked[:30],1):
+for i,j in enumerate((trackA+trackB)[:30],1):
     print(f"{i:2}. [{j['score']:.0f}] {j['fit'][:2]} {j['comp'][:24]:24} | {j['title'][:38]:38} | {', '.join(j['why'][:2])}")
