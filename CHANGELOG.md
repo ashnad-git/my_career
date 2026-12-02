@@ -22,10 +22,14 @@ Notice is being served. Last working day is **2027-01-30**. 16 applications sent
 - **2026-12-02 19:54** — `scripts/job_harvest/rank_jobs.py`: Track A / Track B sections, FALLBACK base score, excludes already-applied and NOT SUITABLE roles. `JOB_RANKING.md` regenerated (19 roles left, was 473 stale).
 - **2026-12-02 19:55** — `.claude/commands/job-hunt.md`: sprint context, three-channel rule, Track B filters, `posts` runs first (`all` order: posts, people, emails, jobs, rank), 8 accountant post queries, Naukrigulf accountant slugs.
 
+- **2026-12-02 20:10** — Added the accountant-fallback master: `resumes/Muhammed_Ashnad_Accountant_Resume.md`, `scripts/resumes/accountant.py`, key `accountant` in `scripts/build_resume_pdf.py`, PDF built (2 pages). `/hr-audit` vs NAFFCO Treasury & Cash Accountant: 56/100, ATS pass, HR borderline. Not sent anywhere.
+- **2026-12-02 20:15** — `USER_PROFILE.md`: recorded confirmed Promotech facts (bank reconciliations, bank transfers/payment runs, journal entries, daily cash position). `PENDING.md`: next session now builds the JD database first, then judges the CVs against it. No NAFFCO-specific resume.
+
 ### Decisions (Ashnad, 2026-12-02)
 - Archive applied jobs, keep for dedup.
 - Accountant tier: Accountant, Senior/Management/Cost/GL/Financial Accountant, Finance Officer, Accounts Executive. Keep the 5k AED floor. Still reject Junior/Assistant clerical, AP/AR-only.
 - LinkedIn: 80% hiring posts / 20% job listings. Naukrigulf and Indeed are a separate channel at maximum volume.
+- Keep Power BI, SQL and Budgeting & Forecasting on the CV (Ashnad will defend them). Build a large JD database before tailoring any CV.
 
 ---
 

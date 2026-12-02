@@ -14,11 +14,20 @@
 
 ## NEXT SESSION (in this order)
 
+**Decision 2026-12-02:** build the JD database first, tailor CVs after. No NAFFCO-specific resume yet.
+
 1. **LinkedIn hiring-posts harvest** on Ashnad's Mac Chrome: FP&A queries plus accountant-fallback queries, past-week first then past-month. Run `scripts/job_harvest/build_posts.py` → `HIRING_POSTS.md` (EMAIL > DM > CONNECT).
-2. **Indeed + Naukrigulf sweeps** (own channel, maximum volume, both tracks). Then a small LinkedIn listings pass (the 20%). Dedup + trim. Populate `JOB_PIPELINE.md`.
-3. **Build the accountant-fallback master resume** (Track B), run `/hr-audit`.
-4. **Tailor and apply** to the top 3 to 5 roles (CLAUDE.md checklist).
-5. Ashnad sends 10+ DMs/emails from the posts list. Claude never auto-sends.
+2. **Indeed + Naukrigulf sweeps** (own channel, maximum volume, both tracks, GulfTalent and Bayt via Chrome). Then a small LinkedIn listings pass (the 20%). Save every JD to `jds/`, dedup + trim. Populate `JOB_PIPELINE.md`.
+3. **Judge the CVs against the database:** once about 150+ JDs exist, run keyword frequency by track (what Track A and Track B JDs actually ask for) and compare to the master and accountant-fallback CVs. Output: a gap list and which skills to keep or cut.
+4. **Then tailor and apply** to the top roles (CLAUDE.md checklist, `/hr-audit` before and after).
+5. Ashnad sends 10+ DMs/emails a day from the posts list. Claude never auto-sends.
+
+### Open items from the 2026-12-02 audit of the accountant-fallback CV (score 56/100 vs NAFFCO Treasury & Cash Accountant)
+- Facts confirmed (see `USER_PROFILE.md`): bank reconciliations, bank transfers/payment runs, journal entries, daily cash position. Fold them into `resumes/Muhammed_Ashnad_Accountant_Resume.md` after the database review.
+- Still to ask Ashnad: number of bank accounts reconciled, frequency, journal volume.
+- Weak spots to fix then: no "bank" wording on the CV, BB Advisory adds nothing for accountant roles, cert list is padded, CV is 2 pages with an orphaned heading, the shared template puts an em dash between company and location.
+- Decided: keep Power BI, SQL, Budgeting & Forecasting (Ashnad will defend them). Note: no Power BI dashboard is built yet.
+- NAFFCO Treasury & Cash Accountant (AED 4-5k, Oracle ERP) is saved in `jds/` only as data. NAFFCO FP&A was already applied to in August.
 
 ---
 

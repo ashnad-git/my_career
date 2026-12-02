@@ -213,6 +213,16 @@ metadata:
 - Payroll support
 - Audit assistance
 
+### Confirmed Hands-On Work (Ashnad confirmed 2026-12-02, for accountant-track tailoring)
+Ashnad confirmed he does **all four** of these at Promotech today, so they can go on the accountant CV and in cover messages as real experience:
+- **Bank reconciliations** (bank statements reconciled to the ledger, reconciling items cleared)
+- **Bank transfers / payment runs** (processes them, not only records supplier payments)
+- **Journal entries** (manual entries and period-end postings in Odoo)
+- **Day-to-day cash position tracking** across bank accounts, used for payment scheduling
+
+Still to capture before writing bullets (ask, do not guess): number of bank accounts reconciled, reconciliation frequency (daily/weekly/monthly), typical monthly journal volume.
+Skills decision (2026-12-02): Ashnad keeps Power BI, SQL and Budgeting & Forecasting on the CV and will defend them. Audit note: Power BI has no built dashboard yet (Phase 2C not started) and Budgeting & Forecasting is backed by the Zara & Co. model only.
+
 ### Key Insight
 This role demonstrates your ability to:
 - **See broken systems and fix them** (not just "do my job")

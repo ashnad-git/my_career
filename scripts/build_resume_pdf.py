@@ -40,6 +40,7 @@ from resumes import (
     mishipay,
     confjr,
     firstpoint,
+    accountant,
 )
 
 RESUMES = {
@@ -58,6 +59,7 @@ RESUMES = {
     "mishipay":         mishipay.build,
     "confjr":           confjr.build,
     "firstpoint":       firstpoint.build,
+    "accountant":       accountant.build,
 }
 
 if __name__ == "__main__":
