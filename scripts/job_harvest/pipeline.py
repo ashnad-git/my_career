@@ -210,7 +210,7 @@ SEARCH_TERMS = [
     # Track B additions (2026-12-02)
     "gl accountant","reporting accountant","accountant dubai","senior management accountant",
 ]
-LOCATIONS = ["Dubai","Abu Dhabi","Sharjah","United Arab Emirates"]
+LOCATIONS = ["Dubai","Abu Dhabi"]   # 2026-12-02: Dubai only, Abu Dhabi low priority
 
 def run_batch(terms, sites, locations, results=40, hours=1000):
     st=load_state()
@@ -224,7 +224,7 @@ def run_batch(terms, sites, locations, results=40, hours=1000):
                 jobs=scrape_jobs(site_name=sites, search_term=term, location=loc,
                                  results_wanted=results, hours_old=hours,
                                  country_indeed="United Arab Emirates",
-                                 linkedin_fetch_description=False)
+                                 linkedin_fetch_description=True)   # 2026-12-02: must be True, JDs are saved verbatim
             except Exception as e:
                 print(f"  [scrape-fail] {term}@{loc}: {e}")
                 continue
@@ -240,6 +240,9 @@ def run_batch(terms, sites, locations, results=40, hours=1000):
                 em=row.get("emails")
                 if em and str(em)!="nan":
                     email_rows.append({"email":em,"company":company,"title":title,"url":url})
+                _loc=str(row.get("location") or "").lower()
+                if re.search(r'sharjah|ajman|ras al|fujairah|umm al|saudi|riyadh|qatar|doha|oman|muscat|bahrain|kuwait', _loc) and not re.search(r'dubai|abu dhabi', _loc):
+                    rejected+=1; continue
                 if (not url or url in existing_urls or url in seen_this_run or s in existing_sigs
                         or already_applied(company, title)):
                     dup+=1; continue

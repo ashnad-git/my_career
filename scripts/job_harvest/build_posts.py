@@ -86,6 +86,10 @@ HIRING_KW = re.compile(
 )
 
 UAE_KW = re.compile(r'\b(uae|dubai|abu dhabi|sharjah|difc|adgm|ajman|ras al khaimah)\b', re.I)
+# Geography rule (2026-12-02): Dubai only; Abu Dhabi = low priority; other emirates skipped
+DUBAI_KW = re.compile(r'\b(dubai|difc|jebel ali|jafza|business bay|deira|al barsha|dubai marina|jlt|dmcc|al quoz|dubai south|silicon oasis|dip|motor city|downtown)\b', re.I)
+ABU_DHABI_KW = re.compile(r'\b(abu dhabi|adgm|al ain|mussafah|khalifa city)\b', re.I)
+OTHER_EMIRATE_KW = re.compile(r'\b(sharjah|ajman|ras al khaimah|rak|fujairah|umm al quwain|uaq)\b', re.I)
 
 MAX_AGE_DAYS = 35   # past-month searches only; drop anything older
 
@@ -145,6 +149,10 @@ def is_relevant(p):
     # must be UAE context
     if not UAE_KW.search(combined):
         return False, "no UAE context"
+
+    # Dubai only (Abu Dhabi allowed as low priority); posts located only in other emirates are skipped
+    if not DUBAI_KW.search(post_text) and not ABU_DHABI_KW.search(post_text) and OTHER_EMIRATE_KW.search(post_text):
+        return False, "outside Dubai (other emirate)"
 
     # poster must be manager+ or HR, or a known repost hub
     is_hub = bool(HUB_POSTERS.search(p.get("poster_name", "") + " " + headline))
@@ -344,6 +352,7 @@ for p in raw:
     p["_score"] = score
     p["_track"] = post_track(p)
     p["_age"] = age_days(p.get("date_label", ""))
+    p["_loc"] = 0 if DUBAI_KW.search(p.get("post_text", "")) else (2 if ABU_DHABI_KW.search(p.get("post_text", "")) else 1)
     p["_action"] = action_type(p)
     kept.append(p)
 
@@ -354,7 +363,7 @@ if skipped_dups:
 # (accountant fallback), then freshest first, then score desc
 ACTION_ORDER = {"EMAIL": 0, "DM": 1, "CONNECT": 2}
 TRACK_ORDER = {"FP&A": 0, "BOTH": 0, "ACCOUNTANT": 1}
-kept.sort(key=lambda p: (ACTION_ORDER.get(p["_action"][0], 3), TRACK_ORDER.get(p["_track"], 1),
+kept.sort(key=lambda p: (p["_loc"], ACTION_ORDER.get(p["_action"][0], 3), TRACK_ORDER.get(p["_track"], 1),
                          p["_age"], -p["_score"]))
 
 print(f"Kept {len(kept)} relevant posts after filtering.")

@@ -75,9 +75,10 @@ def score(j):
     if re.search(r'big 4|big four|\bey\b|ernst|professional services|audit firm', d): s+=4
     if re.search(r'cma|acca|cpa|cima|part.?qualified|pursuing', d): s+=3
     # location
-    if 'dubai' in loc: s+=6
-    elif 'abu dhabi' in loc: s+=3
-    elif re.search(r'sharjah|ajman|fujairah|ras al', loc): s+=1
+    # Geography rule 2026-12-02: Dubai only, Abu Dhabi low priority, other emirates out
+    if 'dubai' in loc: s+=10
+    elif 'abu dhabi' in loc: s-=5; why.append('Abu Dhabi (low priority)')
+    elif re.search(r'sharjah|ajman|fujairah|ras al|umm al', loc): s-=25; why.append('outside Dubai')
     if re.search(r'egypt|luxor|papua|new guinea|saudi|riyadh|jeddah|qatar|doha|oman|muscat', loc) and 'uae' not in loc[:80]: s-=15; why.append('non-UAE location')
     # 5-day week
     if re.search(r'5[ -]day|five[ -]day', d): s+=3; why.append('5-day week')

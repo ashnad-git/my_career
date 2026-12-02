@@ -187,12 +187,15 @@ Also repeat the first two Track A queries with `datePosted=past-week`.
 Run these **before** the keyword searches above; they produced far more real UAE vacancies:
 - **A. Repost-hub activity feeds:** open `https://www.linkedin.com/in/<slug>/recent-activity/all/` for `mhassnainumar`, `taomar`, `merinmjoseph`, `mohammad-bawadi-9925562b` (and the UAE CAREERS / UAE Job Hub / GCC Finance Insights pages). Scroll 3-5 times; keep only finance/accounting UAE posts. Each feed gives ~20 posts in a fixed template (role, city, salary, link).
 - **B. Template queries:** `"Hiring Alert" accountant Dubai`, `"Hiring Alert" financial analyst UAE`, `"Apply Through" accountant UAE`, `"Salary: AED" accountant Sharjah`.
-- **C. City-specific:** run Sharjah, Ajman and Abu Dhabi separately.
+- **C. Dubai only:** every query includes "Dubai" (rule 2026-12-02). Abu Dhabi only as a last resort; skip Sharjah/Ajman/other emirates.
 - **E. Track A via corporate TA:** posts by Talent Acquisition people at Al-Futtaim, Majid Al Futtaim, Chalhoub, Al Tayer, Emaar, DP World mentioning finance/FP&A.
 - **F. Freshness:** daily runs use `datePosted=%22past-24h%22`; weekly catch-up uses past-week.
 - **Skip:** OR-queries (LinkedIn ignores OR), broad "we are hiring finance UAE" (global spam), engagement bait ("type YES", "follow our page to apply"), gmail/WhatsApp-only posts unless nothing better.
 - Read gating before drafting: gender, nationality, "own visa", mandatory industry. Ashnad's visa ends with Promotech, so "own visa" roles are a poor fit.
-- Hub posters are allow-listed in `build_posts.py` (`HUB_POSTERS`); add new hubs there.
+- Hub posters are allow-listed in `build_posts.py` (`HUB_POSTERS`); add new hubs there. Hub feeds proved low-yield for Dubai finance on 2026-12-02: run them weekly, not daily.
+- **Proven Dubai queries (2026-12-02):** `"Hiring Alert" accountant Dubai`, `accountant Dubai "send your CV"`, `FP&A Dubai hiring`, `"finance analyst" Dubai hiring`, `"management accountant" Dubai hiring`, `"senior accountant" Dubai hiring`, `"we are hiring" accountant Dubai`, `"finance executive" Dubai hiring`, `"FP&A analyst" Dubai`, `"cost accountant" Dubai hiring`.
+- Skip posts with no company name and no contact route (copy-paste template spam), and dedup by body text (repost pages duplicate each other).
+- **Track A comes mostly from LinkedIn Jobs listings**, not posts: run the jobspy listings sweep for Dubai daily with `hours=24` alongside the posts pass.
 
 ### Step 2 — Extract post data with JavaScript
 

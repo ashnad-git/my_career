@@ -306,7 +306,7 @@ python3 scripts/build_resume_pdf.py <key>
 | **Company preference** | Reputable and stable · 5-day work week (non-negotiable) · No industry restriction |
 | **Salary** | Current: 4,000 AED · Target: 5,000 AED minimum · Below 5k only if strong growth trajectory |
 | **Qualification** | CMA (US) early stages — not a near-term credential, "pursuing" line only |
-| **Geography** | Dubai primary · UAE secondary · GCC as comparison only |
+| **Geography (updated 2026-12-02)** | **Dubai only.** Abu Dhabi is a last resort (low priority, only if the role is clearly strong). Sharjah, Ajman, RAK, other emirates and GCC: skip. |
 
 ---
 

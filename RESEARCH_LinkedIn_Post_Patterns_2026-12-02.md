@@ -64,7 +64,7 @@ Track B = accountant fallback. Saved JDs are in `jds/` with the date 2026-12-02.
 |---|---|---|
 | **A. Follow repost-hub activity feeds** | Open `linkedin.com/in/<hub>/recent-activity/all/` for each hub (list in §2), scroll, keep only finance/accounting UAE posts | One page = ~20 fresh posts, already in a fixed template (role, city, salary, link). Highest yield found so far |
 | **B. Template queries** | Content search for the hub template: `"Hiring Alert" accountant Dubai`, `"Hiring Alert" financial analyst UAE`, `"Apply Through" accountant UAE`, `"Salary: AED" accountant Dubai` | Matches the format the hubs use, avoids job-seeker "open to work" noise |
-| **C. City-specific queries** | Run Sharjah, Ajman, Abu Dhabi separately, not only Dubai | Many accountant posts are Sharjah/Ajman |
+| **C. Dubai-only queries** | Put "Dubai" in every query (Ashnad's rule 2026-12-02: Dubai only, Abu Dhabi last resort) | Removes Sharjah/Ajman/Qatar noise that made up a third of the friend's links |
 | **D. Check the source site directly** | `aehiring.com/accountant-jobs/` (and the finance/analyst category if it exists) every 2-3 days | Same jobs as the hubs, earlier and with employer names. Treat as part of Channel 2 (boards) |
 | **E. Corporate TA people for Track A** | Search posts by "Talent Acquisition" + company (Al-Futtaim, Majid Al Futtaim, Chalhoub, Al Tayer, Emaar, DP World) + "finance" | Where analyst roles actually appear (Jumeirah, Al-Futtaim, Emirates Extrusion examples) |
 | **F. Past-24h daily** | `datePosted="past-24h"` once a day instead of past-week | Half of the friend's links were 3+ weeks old; early applicants get read |
@@ -77,3 +77,29 @@ Track B = accountant fallback. Saved JDs are in `jds/` with the date 2026-12-02.
 - `scripts/job_harvest/build_posts.py`: hub posters (above) are allowed even though their headlines are not finance titles.
 - `.claude/commands/job-hunt.md` (`posts` phase): methods A to F added; aehiring.com added as a Channel 2 source.
 - 8 JDs saved to `jds/`; apply-able ones added to `JOB_PIPELINE.md` Track B.
+
+---
+
+## 5. Second run, Dubai only (2026-12-02 evening): what actually worked
+
+**Setup:** 12 Dubai content-search queries (past week, newest first) + 3 hub activity feeds = 128 posts collected, 58 passed the Dubai/finance/hiring filter, 17 read in full.
+
+| Source | Posts read | Usable for Ashnad |
+|---|---|---|
+| Keyword content search (12 queries) | ~75 | 4 (MRBF Holding, Blanc Atelier, Nakshathra, Finance Executive DM) |
+| Hub activity feeds (3 hubs) | ~55 | 0 new fits (mostly non-finance or Junior/sub-5k) |
+| **LinkedIn Jobs listings (jobspy, Dubai, 2 weeks)** | see CHANGELOG | **Most Track A roles** (Mubadala Health, Al Tayer, ENGIE, MBRF, Baker Hughes, Yaumi, Al-Futtaim BP&A...) |
+
+**Findings**
+1. **Track A (FP&A/FA) roles come from LinkedIn Jobs, not posts.** Across both post runs only 2 FA posts were real and in reach (Emirates Extrusion, Al-Futtaim list). The listings sweep found dozens with full JDs. Recommendation: keep posts first for Track B and direct-contact roles, but run the listings sweep daily for Track A (it is automated and costs no browser time).
+2. **Best posts are from company pages or in-house HR with a corporate email** (MRBF `hr@mrbf.com`, Blanc Atelier `careers@`, Nakshathra `hrgcc@`). Query that finds them: `"send your CV" accountant Dubai`, `"we are hiring" accountant Dubai`.
+3. **Copy-paste template spam:** the same "Senior Accountant, Dubai, AED 8,000-10,000, share your CV with the recruiter" text was posted by 3+ unrelated people with no company and no email. Skip any post with no company and no contact route.
+4. **Repost pages duplicate each other** (Hiring Now / Job Openings / HR Jobs posted the same Nakshathra ad). Dedup by body text, not poster.
+5. **Hub feeds are low yield for finance in Dubai.** Keep them weekly, not daily.
+6. **Gating is heavy in Dubai accountant posts:** Indian male only, hotel-industry mandatory, real-estate-developer mandatory, Russian-speaking, Emirati-only. About half the Dubai accountant posts fail on gating, not skills.
+7. **Content search returns only ~5-9 posts per query** (no deep scroll). More distinct queries beat scrolling one query.
+
+**Daily routine from now on**
+1. Listings sweep (automated, Dubai, `hours_old=24`): `python3 -u -c "import sys;sys.path.insert(0,'scripts/job_harvest');from pipeline import run_batch,SEARCH_TERMS;run_batch(SEARCH_TERMS,['linkedin'],['Dubai'],results=40,hours=24)"`
+2. Posts: the 12 Dubai queries with `past-24h`. Read only posts with a company name and a contact route.
+3. Hub feeds: once a week.

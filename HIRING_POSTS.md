@@ -105,3 +105,68 @@ Attach: FP&A / BOTH posts use `Muhammed_Ashnad_Resume.pdf` (master, repo root). 
 
 Attach: FP&A / BOTH posts use `Muhammed_Ashnad_Resume.pdf` (master, repo root). ACCOUNTANT posts use `resumes/Muhammed_Ashnad_Accountant_Resume.pdf` (accountant-fallback master).
 
+
+---
+
+## LinkedIn Hiring Posts, Batch 2 2026-12-02 evening (Dubai only, 4 posts)
+
+All four are Track B (accountant). Attach `resumes/Muhammed_Ashnad_Accountant_Resume.pdf`. JDs are in `jds/`.
+
+### Email Outreach (3)
+
+#### 1. MRBF Holding (company page)
+- **Role:** Accountant, Emirates Office Towers, Dubai  |  **Posted:** 1d  |  **Email:** hr@mrbf.com
+- **Why:** bank portals, bank recs, audit schedules and cash flow forecasts are all current Promotech work. Gap: intercompany and group consolidation.
+- **Status:** PENDING
+- **Draft:**
+
+  **Subject:** Accountant application, Muhammed Ashnad
+
+  **Body:**
+  Hi,
+
+  Saw the Accountant opening at MRBF Holding and wanted to send my CV. At Promotech Advertising in Dubai I handle the bank portal payments, bank reconciliations, daily cash position and the audit schedules, and I moved the company from Tally to Odoo. Before that I was a Tax Analyst at EY. My last day at Promotech is 30 Jan, so I can join early Feb. Would you be open to a quick call?
+
+  Muhammed Ashnad
+  muhammedashnad@gmail.com
+
+#### 2. Blanc Atelier Interior Design (company page)
+- **Role:** Accountant, Dubai, 2-4 yrs  |  **Posted:** 1d  |  **Email:** careers@blancatelier.com
+- **Status:** PENDING
+- **Draft:**
+
+  **Subject:** Accountant role, Muhammed Ashnad
+
+  **Body:**
+  Hi,
+
+  Saw your post for an Accountant and wanted to send my CV across. I'm at Promotech Advertising in Dubai doing month end close, VAT, AP/AR and bank reconciliations, and I set up our move from Tally to Odoo. Project based billing is a big part of what we do, so fit-out accounts would feel familiar. I'm free to join from early Feb. Is the role still open?
+
+  Muhammed Ashnad
+  muhammedashnad@gmail.com
+
+#### 3. Nakshathra Gold & Diamonds (Head Office Dubai)
+- **Role:** Senior Accountant (month-end close, review, reporting)  |  **Posted:** 11h  |  **Email:** hrgcc@nakshathra.com
+- **Status:** PENDING
+- **Draft:**
+
+  **Subject:** Senior Accountant, Head Office Dubai
+
+  **Body:**
+  Hi,
+
+  I'm applying for the Senior Accountant role at your Dubai head office. I currently run month end close and the monthly reports for the CEO at Promotech Advertising, and I moved the company onto Odoo. Before that I was at EY in tax. I can join from early Feb. Happy to share anything else you need.
+
+  Muhammed Ashnad
+  muhammedashnad@gmail.com
+
+### DM Outreach (1)
+
+#### 4. Jamal Ahmad Khan
+- **Role:** Finance Executive, unnamed business group, Dubai, AED 4,500-5,000  |  **Posted:** 1h
+- **How:** comment "Interested" on the post, then DM the CV
+- **Why:** daily cash flow, bank transfers and VAT are his exact duties now. Pay is at the floor, confirm 5k before going far.
+- **Status:** PENDING
+- **Draft DM:**
+
+  Hi Jamal, saw your post about the Finance Executive role. I handle daily cash position, bank transfers and VAT at Promotech Advertising in Dubai right now, so it lines up closely. My last day there is 30 Jan. Is the 5k end of the range possible for someone with that background?
