@@ -24,7 +24,8 @@
 
 ### Open items from the 2026-12-02 audit of the accountant-fallback CV (score 56/100 vs NAFFCO Treasury & Cash Accountant)
 - Facts confirmed (see `USER_PROFILE.md`): bank reconciliations, bank transfers/payment runs, journal entries, daily cash position. Fold them into `resumes/Muhammed_Ashnad_Accountant_Resume.md` after the database review.
-- Still to ask Ashnad: number of bank accounts reconciled, frequency, journal volume.
+- Answered: company has 1 bank account (never say "multiple"); journal volume about 300 but unsure, so no journal count on any CV. Still to ask: how often the bank rec is done (daily / weekly / monthly).
+- Honest fit note: one account and modest volume is thinner than JDs asking for "high volumes" and "daily banking" (e.g. NAFFCO Treasury). Frame as accurate bank rec and payments discipline, not scale.
 - Weak spots to fix then: no "bank" wording on the CV, BB Advisory adds nothing for accountant roles, cert list is padded, CV is 2 pages with an orphaned heading, the shared template puts an em dash between company and location.
 - Decided: keep Power BI, SQL, Budgeting & Forecasting (Ashnad will defend them). Note: no Power BI dashboard is built yet.
 - NAFFCO Treasury & Cash Accountant (AED 4-5k, Oracle ERP) is saved in `jds/` only as data. NAFFCO FP&A was already applied to in August.
