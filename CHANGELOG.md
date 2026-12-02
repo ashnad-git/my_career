@@ -25,6 +25,8 @@ Notice is being served. Last working day is **2027-01-30**. 16 applications sent
 - **2026-12-02 20:10** — Added the accountant-fallback master: `resumes/Muhammed_Ashnad_Accountant_Resume.md`, `scripts/resumes/accountant.py`, key `accountant` in `scripts/build_resume_pdf.py`, PDF built (2 pages). `/hr-audit` vs NAFFCO Treasury & Cash Accountant: 56/100, ATS pass, HR borderline. Not sent anywhere.
 - **2026-12-02 20:15** — `USER_PROFILE.md`: recorded confirmed Promotech facts (bank reconciliations, bank transfers/payment runs, journal entries, daily cash position). `PENDING.md`: next session now builds the JD database first, then judges the CVs against it. No NAFFCO-specific resume.
 
+- **2026-12-02 21:00** — First LinkedIn hiring-posts harvest (Mac Chrome, 8 queries, about 55 posts read). 4 usable posts saved to `HIRING_POSTS.md` (Emirates Extrusion Financial Analyst, Al-Futtaim finance roles, a Sharjah Senior Accountant, MF Group Accountant). Hit rate about 1 in 14. Seen roles added to `JOB_PIPELINE.md` (Track A 4, Track B 4). `build_posts.py` now accepts per-post `company` / `role` / `note`, matches "send/share your CV" as hiring intent, and dedups placeholder post ids.
+
 ### Decisions (Ashnad, 2026-12-02)
 - Archive applied jobs, keep for dedup.
 - Accountant tier: Accountant, Senior/Management/Cost/GL/Financial Accountant, Finance Officer, Accounts Executive. Keep the 5k AED floor. Still reject Junior/Assistant clerical, AP/AR-only.

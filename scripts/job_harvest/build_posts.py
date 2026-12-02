@@ -80,7 +80,8 @@ HIRING_KW = re.compile(
     r'\b(hiring|we.re hiring|looking for|seeking|open role|open position|'
     r'join (?:us|our team|the team)|send (?:your |me )?(?:cv|resume)|'
     r'dm me|message me|reach out|apply|opportunity|vacancy|vacancies|'
-    r'feel free to (?:send|reach|dm)|drop (?:your|me))\b',
+    r'feel free to (?:send|reach|dm)|drop (?:your|me)|cv submissions?|'
+    r'(?:submit|share|email|send) (?:your )?(?:updated )?(?:cv|resume))\b',
     re.I
 )
 
@@ -245,8 +246,8 @@ def draft_dm(p, action):
     """Humanized drafts (see CLAUDE.md writing rules): no em dashes, no bullets, no sign-off boilerplate.
     Gets to the point in sentence one and closes with one direct question. Track-aware."""
     fn = _first_name(p.get("poster_name", "there"))
-    comp = _company_from_headline(p.get("poster_headline", ""))
-    role_hint = _role_hint(p.get("post_text", ""))
+    comp = p.get("company") or _company_from_headline(p.get("poster_headline", ""))
+    role_hint = p.get("role") or _role_hint(p.get("post_text", ""))
     act, email = action
     track = p.get("_track", "FP&A")
     acct = track == "ACCOUNTANT"
@@ -307,6 +308,7 @@ if os.path.exists(OUT):
     _hp_text = open(OUT, encoding="utf-8", errors="ignore").read()
     _known_post_urls = set(re.findall(r'https://www\.linkedin\.com/feed/update/[^\s)\]]+', _hp_text))
     _known_post_urls |= set(re.findall(r'\*\*Post:\*\*\s*(https://[^\s\n]+)', _hp_text))
+    _known_post_urls |= set(re.findall(r'\*\*Post:\*\*\s*(li-post:[^\s\n]+)', _hp_text))
     print(f"Loaded {len(_known_post_urls)} existing post URLs from HIRING_POSTS.md")
 
 raw = json.load(open(SRC))
@@ -395,6 +397,8 @@ for act_key in ["EMAIL", "DM", "CONNECT"]:
         if emails_in_post:
             section.append(f"- **Email in post:** {', '.join(emails_in_post)}")
         section.append(f"- **Post preview:** _{post_snippet}..._")
+        if p.get("note"):
+            section.append(f"- **Note:** {p['note']}")
         section.append(f"- **Status:** PENDING")
         section.append(f"- **Draft:**\n")
         section.append(f"  {dm_draft.replace(chr(10), chr(10)+'  ')}\n")

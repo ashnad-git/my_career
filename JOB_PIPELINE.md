@@ -46,14 +46,22 @@
 *Empty as of 2026-12-02. The first sprint harvest populates this.*
 
 ### Track A: FP&A / Financial Analyst
+*Seen on LinkedIn hiring posts 2026-12-02. JD not opened yet, so no `jds/` file. Open and save the JD before tailoring.*
+
 | # | Company | Role | Source | Fit | URL | Notes |
 |---|---|---|---|---|---|---|
-| — | — | — | — | — | — | — |
+| 1 | Emirates Extrusion Factory (Jebel Ali) | Financial Analyst (Mid-Level) | LinkedIn post, Ali Sheikh (HR) | 🟡 GOOD FIT | Email Admin.hr@emiratesextrusion.com | 2-3 yrs costing/fin analysis, budgets, MIS, variance. "Female candidates preferred", immediate joiner. Full spec is in `HIRING_POSTS.md` |
+| 2 | Al-Futtaim Automotive | Financial Analyst, BP&A | LinkedIn post (Nayak) + UAE Job Hub | 🟡 GOOD FIT | Al-Futtaim careers portal; https://lnkd.in/eYV7Pc9d | Posted ~24 Nov. Find the exact posting on the portal |
+| 3 | Al-Futtaim Automotive | MIS & Reporting Analyst | UAE Job Hub post | 🟡 GOOD FIT | Al-Futtaim careers portal; https://lnkd.in/eYV7Pc9d | Earlier batch of the same 34-role list |
+| 4 | Al-Futtaim Automotive | Senior Financial Analyst, FP&A & Corporate Finance | UAE Job Hub post | 🟠 STRETCH | Al-Futtaim careers portal | Senior title |
 
 ### Track B: Accountant fallback
 | # | Company | Role | Source | Fit | URL | Notes |
 |---|---|---|---|---|---|---|
-| — | — | — | — | — | — | — |
+| 1 | Aldar Properties (Abu Dhabi) | Senior Accountant, Financial Reporting | LinkedIn job-alert post | 🟣 FALLBACK | https://lnkd.in/eiK_RCkH | IFRS close, consolidation, reconciliations. "Senior" so check the years required on the JD |
+| 2 | talabat (Dubai) | Accountant | Arab1.ae post | 🟣 FALLBACK | https://cutt.ly/JyFFNBTz | Aggregator post, open the link to read the JD |
+| 3 | Sharjah company (via Shujaat Hussain) | Senior Accountant | LinkedIn post | 🟣 FALLBACK | LinkedIn DM, CVs via LinkedIn only | Experience not stated |
+| 4 | MF Group (UAE) | Accountant (remote, QuickBooks) | El-Nahhas roundup | 🟣 FALLBACK | arshaad@mfgroup.ae | Low priority |
 
 ---
 
