@@ -447,7 +447,7 @@ Capture for each role:
 
 ---
 
-**Last Updated:** 2026-08-25  
-**Current Phase:** Applications active — 110 JDs in archive, 13 applied, 44 new STRONG/GOOD FIT queued. Phase 2B FP&A model in parallel.  
+**Last Updated:** 2026-12-02  
+**Current Phase:** Applications active — fresh start 2026-12-02: to-apply queue cleared, 45 JDs in archive (30 for applied companies), 16 applied. Phase 2B FP&A model in parallel.  
 **Indeed scraper:** `python-jobspy` (free, no auth). Run: `from jobspy import scrape_jobs` — see scratchpad/scrape_jobs.py for reference.  
-**Next Review:** Read PENDING.md first — ABDULLA ALARIF overdue (3 sessions), 44 jobs to apply, 14 LinkedIn JDs to fetch, 20 connections + 3 recruiter emails pending.
+**Next Review:** Read PENDING.md first — queue is empty after the 2026-12-02 reset; next harvest populates JOB_PIPELINE.md ACTIVE section. Methods changes still to be decided.

@@ -4,6 +4,14 @@ All notable changes to this repository are documented here. Timestamped entries 
 
 ---
 
+## [2026-12-02] — Pipeline Fresh Start: To-Apply Queue Cleared
+
+### Changed
+- **2026-12-02 18:55** — Removed all unapplied jobs from `JOB_PIPELINE.md` (ACTIVE and BATCH sections). Kept APPLIED, RESPONSES, REJECTED, cover letter formula, title variants, job boards and recruiter contacts. Old tracker is at commit `7f941c4`.
+- **2026-12-02 18:55** — Deleted 696 `jds/` files with status "Found — not yet applied" for companies not yet applied to. Kept 30 files for applied companies, 15 non-pending files (rejected, not applying, no status). Backup of the deleted set: `scratchpad/jds_backup_2026-12-02.tgz` (session-local, may be cleared).
+
+---
+
 ## [2026-08-31] — Session 21: Notion Portfolio Page — Published
 
 ### Added
