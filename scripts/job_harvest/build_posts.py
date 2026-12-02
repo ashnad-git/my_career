@@ -109,6 +109,15 @@ def age_days(label):
     return {"h": 0, "m": 0, "d": n, "w": n * 7, "mo": n * 30, "y": n * 365, "yr": n * 365}[u]
 
 
+# Repost hubs: people/pages whose headline is not a finance title but who post real UAE vacancies daily
+# in a fixed template. See RESEARCH_LinkedIn_Post_Patterns_2026-12-02.md.
+HUB_POSTERS = re.compile(
+    r'(muhammad hassnain umar|tamer omar|merin mary joseph|mohammad bawadi|'
+    r'uae careers|uae job hub|gcc finance insights|careers in dubai|arab1)',
+    re.I
+)
+
+
 def is_relevant(p):
     """True if post is from a decision-maker/HR in the right domain."""
     headline = p.get("poster_headline", "")
@@ -137,12 +146,13 @@ def is_relevant(p):
     if not UAE_KW.search(combined):
         return False, "no UAE context"
 
-    # poster must be manager+ or HR
-    if not KEEP_SENIORITY.search(headline):
+    # poster must be manager+ or HR, or a known repost hub
+    is_hub = bool(HUB_POSTERS.search(p.get("poster_name", "") + " " + headline))
+    if not is_hub and not KEEP_SENIORITY.search(headline):
         return False, "poster not senior enough"
 
     # skip peers even if they slip through
-    if PEER_FILTER.search(headline) and not KEEP_SENIORITY.search(headline):
+    if not is_hub and PEER_FILTER.search(headline) and not KEEP_SENIORITY.search(headline):
         return False, "peer-level poster"
 
     return True, "ok"

@@ -27,6 +27,8 @@ Notice is being served. Last working day is **2027-01-30**. 16 applications sent
 
 - **2026-12-02 21:00** — First LinkedIn hiring-posts harvest (Mac Chrome, 8 queries, about 55 posts read). 4 usable posts saved to `HIRING_POSTS.md` (Emirates Extrusion Financial Analyst, Al-Futtaim finance roles, a Sharjah Senior Accountant, MF Group Accountant). Hit rate about 1 in 14. Seen roles added to `JOB_PIPELINE.md` (Track A 4, Track B 4). `build_posts.py` now accepts per-post `company` / `role` / `note`, matches "send/share your CV" as hiring intent, and dedups placeholder post ids.
 
+- **2026-12-02 22:00** — Checked all 23 friend-shared LinkedIn links: 0 FP&A, 6 apply-able Track B accountant roles (stretch/low), 2 closed (incl. BDO, best fit), 15 skip (Qatar/Oman, sub-5k, gated, senior). 8 JDs saved to `jds/`, 6 added to `JOB_PIPELINE.md`. New `RESEARCH_LinkedIn_Post_Patterns_2026-12-02.md`: 14 of 23 posts came from 5 repost hubs; their source site is aehiring.com. `build_posts.py` allow-lists hub posters; `job-hunt.md` posts phase gets hub activity feeds, template queries, city queries, past-24h runs, and aehiring.com as a board source.
+
 ### Decisions (Ashnad, 2026-12-02)
 - Archive applied jobs, keep for dedup.
 - Accountant tier: Accountant, Senior/Management/Cost/GL/Financial Accountant, Finance Officer, Accounts Executive. Keep the 5k AED floor. Still reject Junior/Assistant clerical, AP/AR-only.

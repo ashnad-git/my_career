@@ -55,6 +55,8 @@ Load browser tools with ToolSearch (one call): `select:mcp__claude-in-chrome__li
 
 **Naukrigulf** (`https://www.naukrigulf.com/<title>-jobs-in-uae`, paginate with `-2`, `-3`, ...). Track A slugs: `financial-analyst`, `fp-a-analyst`, `finance-analyst`, `financial-planning-analyst`, `commercial-analyst`, `management-reporting-analyst`, `budget-analyst`, `cost-analyst`. **Track B (accountant fallback) slugs: `accountant`, `senior-accountant`, `management-accountant`, `cost-accountant`, `general-accountant`, `financial-accountant`, `finance-officer`, `accounts-executive`.** Job URL slugs encode title, company, and experience, so classify + dedup from the slug (cheap), then fetch full JDs only for net-new keepers via `get_page_text`. Save with `scripts/job_harvest/save_naukri.py "<url>" "<company>" "<title>" "<fit>" "<loc>" <<<DESC`.
 
+**aehiring.com** (source site behind the LinkedIn "Hiring Alert!" reposts): check `https://aehiring.com/accountant-jobs/` (and any finance/analyst category) every 2-3 days. Listings name the employer and link to the apply route; save keepers like any other board JD.
+
 **GulfTalent** (`https://www.gulftalent.com/uae/jobs/title/<title>`): the full JD is server-rendered in `.job-description`, so batch-fetch in-browser with same-origin `fetch()`. Loop ~22 URLs per `javascript_tool` call (CDP times out ~45s), store keepers to `localStorage`. To get JDs to disk, inject them into an `<article id="__dump">` and read via `get_page_text` (which **persists >~110KB outputs to a file** you can parse). Then `scripts/job_harvest/save_gulftalent.py <batch.json>` (dedups by GulfTalent id + company|title, skips national/clerical). Regenerate `scratchpad/jobpipe/archive_keys.json` first for in-browser dedup if needed.
 
 **Gotchas:** `javascript_tool` return is capped ~1KB (pull data in small chunks or via the persist-file trick); `get_page_text` returns much more. Chrome blocks repeated auto-`download()` after the first — prefer chunked pulls or the persist-file trick; if you must download, ask the user (per the download rule) and expect only the first to land.
@@ -179,6 +181,18 @@ https://www.linkedin.com/search/results/content/?keywords=accountant%20%22urgent
 https://www.linkedin.com/search/results/content/?keywords=%22general%20ledger%22%20accountant%20vacancy%20Dubai&datePosted=past-month
 ```
 Also repeat the first two Track A queries with `datePosted=past-week`.
+
+
+### Step 1b — Higher-yield methods (from `RESEARCH_LinkedIn_Post_Patterns_2026-12-02.md`)
+Run these **before** the keyword searches above; they produced far more real UAE vacancies:
+- **A. Repost-hub activity feeds:** open `https://www.linkedin.com/in/<slug>/recent-activity/all/` for `mhassnainumar`, `taomar`, `merinmjoseph`, `mohammad-bawadi-9925562b` (and the UAE CAREERS / UAE Job Hub / GCC Finance Insights pages). Scroll 3-5 times; keep only finance/accounting UAE posts. Each feed gives ~20 posts in a fixed template (role, city, salary, link).
+- **B. Template queries:** `"Hiring Alert" accountant Dubai`, `"Hiring Alert" financial analyst UAE`, `"Apply Through" accountant UAE`, `"Salary: AED" accountant Sharjah`.
+- **C. City-specific:** run Sharjah, Ajman and Abu Dhabi separately.
+- **E. Track A via corporate TA:** posts by Talent Acquisition people at Al-Futtaim, Majid Al Futtaim, Chalhoub, Al Tayer, Emaar, DP World mentioning finance/FP&A.
+- **F. Freshness:** daily runs use `datePosted=%22past-24h%22`; weekly catch-up uses past-week.
+- **Skip:** OR-queries (LinkedIn ignores OR), broad "we are hiring finance UAE" (global spam), engagement bait ("type YES", "follow our page to apply"), gmail/WhatsApp-only posts unless nothing better.
+- Read gating before drafting: gender, nationality, "own visa", mandatory industry. Ashnad's visa ends with Promotech, so "own visa" roles are a poor fit.
+- Hub posters are allow-listed in `build_posts.py` (`HUB_POSTERS`); add new hubs there.
 
 ### Step 2 — Extract post data with JavaScript
 

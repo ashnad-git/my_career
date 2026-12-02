@@ -62,6 +62,13 @@
 | 2 | talabat (Dubai) | Accountant | Arab1.ae post | 🟣 FALLBACK | https://cutt.ly/JyFFNBTz | Aggregator post, open the link to read the JD |
 | 3 | Sharjah company (via Shujaat Hussain) | Senior Accountant | LinkedIn post | 🟣 FALLBACK | LinkedIn DM, CVs via LinkedIn only | Experience not stated |
 | 4 | MF Group (UAE) | Accountant (remote, QuickBooks) | El-Nahhas roundup | 🟣 FALLBACK | arshaad@mfgroup.ae | Low priority |
+| 5 | Al Hekmah Financial Bookkeeping & Taxation (Dubai) | Accountant | Friend's link (hub repost) | 🟣 FALLBACK | https://aehiring.com/accountant-jobs/5168/accountant-al-hekmah-financial-bookkeeping-and-taxation-dubai-uae/ | 2 yrs UAE fits. AED 4.5-5.5k. Zoho/QuickBooks. Post 3w old, check still open |
+| 6 | HVAC company (Sharjah) | Accountant | Friend's link (hub repost) | 🟣 FALLBACK | https://lnkd.in/dfsnW5Nt | **Odoo ERP required.** AED 6.5-7.5k. 5+ yrs UAE is the gap |
+| 7 | Azizi Developments (Dubai) | Accountant (manufacturing/industrial) | Friend's link | 🟣 FALLBACK | Mohammed.Shanawaz@azizidevelopments.com | Manufacturing/inventory experience asked for |
+| 8 | Transportation company (UAE) | Accountant | Friend's link | 🟣 FALLBACK | CV via WhatsApp 0543007773 | Duties match current role; no salary stated |
+| 9 | Big Mart General Trading (Ajman) | Senior Accountant | Friend's link (hub repost) | 🟣 FALLBACK | https://lnkd.in/dkgXFK4i | AED 7.5-8.5k, senior title |
+| 10 | Transmission Line Electromechanical Works (Dubai) | Accountant | Friend's link (hub repost) | 🟣 FALLBACK | https://lnkd.in/dEyGE2q8 | AED 6-7k, 3+ yrs contracting required. Low |
+| — | BDO UAE (Dubai) | Experienced Finance Executive | Friend's link (LinkedIn Jobs) | CLOSED | https://www.linkedin.com/jobs/view/4493618471/ | Best fit of the set, closed. Watch BDO UAE careers for repeats |
 
 ---
 
