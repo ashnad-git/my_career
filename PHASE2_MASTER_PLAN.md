@@ -1,10 +1,12 @@
 # Phase 2 Master Plan — Portfolio Build + Job Applications
 
 **Tutor/Mentor Protocol:** Claude reads this file at the START of every Phase 2 session.  
-**Last Updated:** 2026-08-24 22:00  
-**Phase 2 Start Date:** TBD (next session)  
-**Notice Deadline:** 2026-10-28 (Oct 28, 2026)  
-**Contract End:** 2027-01-28
+**Last Updated:** 2026-12-02 19:35 (+04)  
+**Phase 2 Start Date:** 2026-08 (in progress)  
+**Notice:** Being served (deadline passed)  
+**LAST WORKING DAY: 2027-01-30. A job must be secured by then.**
+
+> **SPRINT MODE (from 2026-12-02):** Outreach and applications come first every day. Learning is capped at ~15 min/day. Channels: LinkedIn hiring posts first (80/20 inside LinkedIn), Naukrigulf + Indeed at maximum volume, outreach. Accountant fallback tier added. See `PENDING.md` for the checklist and checkpoints.
 
 ---
 
@@ -13,14 +15,14 @@
 
 | Field | Value |
 |---|---|
-| **Current Week** | Week 5 — Phase 2B complete, LinkedIn post pending |
-| **Current Phase** | Phase 2B — Project 1: FP&A Model (complete — portfolio page live) |
-| **Current Task** | NEXT: Write + post LinkedIn post for Zara & Co. FP&A Model |
-| **Last Session Date** | 2026-08-31 |
-| **Last Session Summary** | Session 21: Notion portfolio page built and published. Page live at https://rust-teal-362.notion.site/Muhammed-Ashnad-Finance-Portfolio-3cce8e1148b0800aa16feeb11a1e7bdc — 3 charts, full project copy, downloadable Excel file, availability footer. GitHub replaced by Notion as showcase platform. |
-| **Next Session: Start With** | 1. Read this file + PENDING.md 2. Catch-up Q&A → DAILY_LOG entry 3. Write LinkedIn post for Zara & Co. FP&A Model (draft here, Ashnad posts) 4. Send 3 overdue recruiter emails 5. Apply STRONG FIT jobs (Property Finder x2, zcreatix, Confidential) |
-| **Blockers** | 3 recruiter emails still unsent (6+ sessions overdue — Brian Casey, Darius Dosieah, Morgan Tull). STRONG FIT queue: Property Finder x2, zcreatix, Confidential Junior Process Performance. GOOD FIT batch not started. |
-| **Applications Sent** | 16 |
+| **Current Week** | Final sprint, 8 weeks to 2027-01-30 (day 1 = 2026-12-02) |
+| **Current Phase** | SPRINT: job search. Phase 2B FP&A model complete (portfolio page live). Phase 2C paused (15 min/day max) |
+| **Current Task** | NEXT: LinkedIn hiring-posts harvest, then Indeed + Naukrigulf sweeps, then apply |
+| **Last Session Date** | 2026-12-02 |
+| **Last Session Summary** | Fresh start: 16 applied jobs archived (`APPLIED_ARCHIVE.md`, kept for dedup), overdue items dropped (3 unsent recruiter emails, Aug queue), NETWORKING stale rows archived, pipeline reset. Accountant fallback tier added. 3-channel rule set (80/20 posts vs listings inside LinkedIn only; Naukrigulf + Indeed at max volume). |
+| **Next Session: Start With** | 1. Read this file + PENDING.md 2. LinkedIn hiring-posts harvest (Mac Chrome) → `HIRING_POSTS.md` 3. Indeed + Naukrigulf sweeps (both tracks) 4. Build the accountant-fallback master CV + `/hr-audit` 5. Tailor + apply top 3 to 5, Ashnad sends 10+ outreach |
+| **Blockers** | None carried over (overdue items dropped 2026-12-02). Dependency: Mac Chrome logged into LinkedIn and Naukrigulf for harvests. |
+| **Applications Sent** | 16 (all archived, all no response) |
 | **Interviews Booked** | 0 |
 | **Project 1 Progress** | 95% — All 9 tabs built, Notion page live, Excel downloadable. Remaining: LinkedIn post only |
 | **Project 2 Progress** | 0% — Not started |

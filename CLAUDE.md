@@ -299,8 +299,10 @@ python3 scripts/build_resume_pdf.py <key>
 
 | Parameter | Decision |
 |---|---|
-| **Primary target roles** | Financial Analyst, FP&A Analyst, Finance Planning Analyst, Management Reporting Analyst |
-| **Timeline** | Contract ends Jan 28 2027 · Notice deadline ~Oct 28 2026 · **5 months total** · Apply + build portfolio simultaneously |
+| **Primary target roles (Track A)** | Financial Analyst, FP&A Analyst, Finance Planning Analyst, Management Reporting Analyst |
+| **Fallback target roles (Track B, added 2026-12-02)** | Accountant, Senior/Management/Cost/GL/Financial Accountant, Finance Officer, Accounts Executive. Keep the 5k AED floor. Still reject Junior/Assistant clerical, AP/AR-only, cashier, admin-cum-accountant. Use the accountant-fallback master CV. Relax per the checkpoints in PENDING.md only if no replies. |
+| **Timeline** | **Notice is being served. Last working day 2027-01-30.** Must have a job by then. Sprint mode from 2026-12-02: outreach and applications first, learning capped at ~15 min/day |
+| **Channel rule (2026-12-02)** | Three separate channels. (1) **LinkedIn: 80% hiring posts by hirers/HR/recruiters, 20% LinkedIn job listings.** (2) **Naukrigulf + Indeed (+ GulfTalent, Bayt): own channel, maximise the number of fit jobs found, not capped by the LinkedIn split.** (3) Outreach (networking, recruiter emails, cold emails). The 80/20 applies only inside LinkedIn. |
 | **Company preference** | Reputable and stable · 5-day work week (non-negotiable) · No industry restriction |
 | **Salary** | Current: 4,000 AED · Target: 5,000 AED minimum · Below 5k only if strong growth trajectory |
 | **Qualification** | CMA (US) early stages — not a near-term credential, "pursuing" line only |
@@ -448,6 +450,6 @@ Capture for each role:
 ---
 
 **Last Updated:** 2026-12-02  
-**Current Phase:** Applications active — fresh start 2026-12-02: to-apply queue cleared, 45 JDs in archive (30 for applied companies), 16 applied. Phase 2B FP&A model in parallel.  
+**Current Phase:** Final sprint to 2027-01-30. Fresh start 2026-12-02: 16 applications archived in `APPLIED_ARCHIVE.md` (kept for dedup), overdue items dropped, pipeline empty. Accountant fallback tier added. Channels: LinkedIn hiring posts first (80/20 inside LinkedIn), Naukrigulf + Indeed at maximum volume, outreach.  
 **Indeed scraper:** `python-jobspy` (free, no auth). Run: `from jobspy import scrape_jobs` — see scratchpad/scrape_jobs.py for reference.  
-**Next Review:** Read PENDING.md first — queue is empty after the 2026-12-02 reset; next harvest populates JOB_PIPELINE.md ACTIVE section. Methods changes still to be decided.
+**Next Review:** Read PENDING.md first (NEXT SESSION list + sprint checkpoints). The queue is empty after the 2026-12-02 reset. The first sprint session runs the LinkedIn hiring-posts harvest, then Indeed + Naukrigulf sweeps, then populates JOB_PIPELINE.md.

@@ -4,6 +4,26 @@ All notable changes to this repository are documented here. Timestamped entries 
 
 ---
 
+## [2026-12-02] — Final Sprint Reset: Fresh Start, Accountant Fallback, LinkedIn-Posts-First
+
+### Context
+Notice is being served. Last working day is **2027-01-30**. 16 applications sent in August, 0 responses.
+
+### Changed
+- **2026-12-02 19:25** — Created `APPLIED_ARCHIVE.md`: the 16 applied jobs moved out of `JOB_PIPELINE.md` (kept for dedup, never re-apply).
+- **2026-12-02 19:30** — Rewrote `JOB_PIPELINE.md`: empty ACTIVE section split into Track A (FP&A/FA) and Track B (accountant fallback), three-channel rule, 🟣 FALLBACK fit rating, accountant title variants.
+- **2026-12-02 19:30** — Rewrote `PENDING.md`: dropped overdue items (3 unsent recruiter emails, Aug queue, stale backlog). Added NEXT SESSION list and sprint checkpoints (12-15, 01-05, 01-20).
+- **2026-12-02 19:32** — `NETWORKING.md`: 22 unsent and 16 stale no-reply rows marked 🗄️ ARCHIVED. Warm and replied contacts untouched.
+- **2026-12-02 19:34** — `CLAUDE.md`: Research Parameters updated (deadline 2027-01-30, accountant Track B, three-channel rule where 80/20 posts vs listings applies only inside LinkedIn, Naukrigulf + Indeed at maximum volume).
+- **2026-12-02 19:35** — `PHASE2_MASTER_PLAN.md`: dashboard reset, sprint mode note, learning capped at ~15 min/day.
+
+### Decisions (Ashnad, 2026-12-02)
+- Archive applied jobs, keep for dedup.
+- Accountant tier: Accountant, Senior/Management/Cost/GL/Financial Accountant, Finance Officer, Accounts Executive. Keep the 5k AED floor. Still reject Junior/Assistant clerical, AP/AR-only.
+- LinkedIn: 80% hiring posts / 20% job listings. Naukrigulf and Indeed are a separate channel at maximum volume.
+
+---
+
 ## [2026-12-02] — Pipeline Fresh Start: To-Apply Queue Cleared
 
 ### Changed

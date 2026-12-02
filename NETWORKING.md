@@ -6,6 +6,8 @@ When a response comes in, paste it here and Claude will help craft the next mess
 
 ---
 
+**Fresh start 2026-12-02:** unsent drafts and invites with no reply after 3+ months are marked 🗄️ ARCHIVED. Warm and replied contacts are unchanged. Drafts are kept in place if one is worth reusing. New outreach in the sprint is driven by `HIRING_POSTS.md` (LinkedIn hiring posts) first.
+
 ## CONNECTION TARGETING STRATEGY
 *(Based on intel from Theodore Bros — TotalEnergies Dubai, 2026-08-23)*
 
@@ -126,7 +128,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Manager, FP&A | Dubai Aerospace Enterprise
 - **Profile:** https://www.linkedin.com/in/devika-menon-82825475/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note sent:**
   > "Hi Devika, I'm transitioning into FP&A in Dubai and came across your profile. FP&A in an aerospace/government entity sounds like a very different set of pressures than commercial FP&A — would love to connect and learn what that looks like in practice."
 - **Their response:** —
@@ -139,7 +141,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** FP&A | MIS | Ex-Landmark Group Dubai
 - **Profile:** https://www.linkedin.com/in/shraddha-dixit/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note sent:**
   > "Hi Shraddha, your FP&A & MIS experience at Landmark Group stood out — retail distribution finance is where I'm focused right now. How did you find the MIS reporting side compared to the core FP&A work? Would love to connect."
 - **Their response:** —
@@ -167,7 +169,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Financial Analyst | FP&A | Financial Modelling | IFRS/GAAP | Diamond DMCC Dubai
 - **Profile:** https://www.linkedin.com/in/ca-hardik-patel-46062020b/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note sent:**
   > "Hi Hardik, the combination of financial modelling, IFRS/GAAP and transfer pricing on your profile is interesting — most FP&A profiles I see in Dubai lean one way or the other. How does that blend play out day-to-day? Would love to connect."
 - **Their response:** —
@@ -180,7 +182,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** FP&A & Financial Modelling | CEO's Office, Sobha | Ex-KPMG Big 4
 - **Profile:** https://www.linkedin.com/in/adrian-m1221/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note sent:**
   > "Hi Adrian, your path from KPMG Big 4 into FP&A at Sobha's CEO office is almost exactly what I'm working toward — I'm post-EY, currently in finance ops, pushing toward FP&A. How did you make that jump? Would love to connect and hear your take."
 - **Their response:** —
@@ -193,7 +195,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Senior Financial Analyst | Finance Business Partner | FP&A | ACCA
 - **Profile:** https://www.linkedin.com/in/nandinivijayan/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note:** Hi Nandini, came across your profile while looking at FP&A folks in Dubai. I'm in finance here making that move and your background stood out. Would love to connect.
 - **Their response:** —
 - **Notes:** Highest mutual connection count in database (21). Senior FA/Finance BP, ACCA. Top networking target.
@@ -204,7 +206,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Senior Finance Manager | FP&A | Oracle FCCS/Fusion | Power BI | ERP Implementation
 - **Profile:** https://www.linkedin.com/in/danishali3/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note:** Hi Danish, FP&A combined with ERP implementation is a combination you don't see often. I'm in finance in Dubai building toward FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** 14 mutual connections, 33K followers. ACCA, MCSI, PMP. Great visibility contact.
@@ -215,7 +217,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Financial Analyst | Dubai Holding | FP&A | Financial Modelling | CMA | MBA
 - **Profile:** https://www.linkedin.com/in/sabithmh/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note:** Hi Sabith, Financial Analyst at Dubai Holding is exactly the kind of role I'm looking at. Came across your profile and wanted to connect.
 - **Their response:** —
 - **Notes:** 13 mutual connections. Dubai Holding is a top target employer. Direct peer.
@@ -226,7 +228,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Senior FP&A Analyst | CMA | FMVA | Financial Analysis & Reporting
 - **Profile:** https://www.linkedin.com/in/mudasir-aslam/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note:** Hi Mudasir, FP&A with CMA and FMVA is a path I'm working toward. Came across your profile and would love to connect.
 - **Their response:** —
 - **Notes:** 12 mutual connections, 10K followers. Based in Jeddah not Dubai but strong FP&A insights. CMA validates Ashnad's certification path.
@@ -237,7 +239,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** CFA | Portfolio Manager | FP&A | Private Equity | M&A
 - **Profile:** https://www.linkedin.com/in/haider-javed-cfa-8a5bb099/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note:** Hi Haider, the FP&A and private equity mix on your profile is rare. I'm in finance in Dubai working toward FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** 11 mutual connections. CFA. Good senior contact for long-term network building.
@@ -248,7 +250,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** CA | Financial Modelling | IFRS | Budgeting and Forecasting | Emaar | Dubai Opera
 - **Profile:** https://www.linkedin.com/in/subodh-lamichhane/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note:** Hi Subodh, FP&A at Emaar is a role I'd love to understand better. I'm in finance here transitioning into FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** 10 mutual connections, 7K followers. CA, Emaar confirmed. High-value employer connection.
@@ -301,7 +303,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** ACCA | Finance Analyst | FP&A & Business Partnering | Ex-EY | Olam
 - **Profile:** https://www.linkedin.com/in/anjali-c-9a5a54121/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note:** Hi Anjali, EY India to FP&A in Dubai is almost exactly what I'm working toward. Would love to connect.
 - **Their response:** —
 - **Notes:** Ex-EY audit India → UAE FP&A. Very similar background to Ashnad. Good peer for transition insights.
@@ -312,7 +314,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Finance Business Partner | FP&A | dubizzle (Bayut) | Ex-Goldman Sachs | ADNOC
 - **Profile:** https://www.linkedin.com/in/ayushsitani/
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Invite note:** Hi Ayush, just applied for a Finance role at dubizzle and came across your profile. Would love to connect.
 - **Their response:** —
 - **Notes:** Finance BP at dubizzle — Ashnad applied to dubizzle Associate Commercial Analyst role. Insider perspective on the team and hiring.
@@ -341,7 +343,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Director of FP&A | Etihad Airways | Abu Dhabi
 - **Profile:** https://www.linkedin.com/in/nirajmadhogaria/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Niraj, Director of FP&A at Etihad is exactly the kind of role I'm working toward. I'm in finance in Dubai making the move into FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** Senior FP&A leader at major airline. If he responds, ask Q1 (self-taught enough?) or Q3 (what tips hiring decision?).
@@ -352,7 +354,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Finance Director | Ras Al Khaimah Economic Zone (RAKEZ)
 - **Profile:** https://www.linkedin.com/in/mohammedafzal/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Mohammed, the finance transformation work at RAKEZ caught my attention. I'm building toward FP&A in Dubai and would love to connect.
 - **Their response:** —
 - **Notes:** Finance Director with SAP and AI-driven analytics focus. Good for understanding digital finance transformation in UAE.
@@ -363,7 +365,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Finance Director FP&A | Egis MESA | Dubai
 - **Profile:** https://www.linkedin.com/in/mohamed-bachiri-3b641741/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Mohamed, Finance Director FP&A at Egis caught my attention. I'm making the move into FP&A in Dubai and would love to be in your network.
 - **Their response:** —
 - **Notes:** FP&A Director at Egis (infrastructure/consulting). Mutual: Jeff Landers, Roshni Pinto.
@@ -374,7 +376,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Group FP&A Controller | GMS Leadership | Oil & Gas / Shipping | Dubai
 - **Profile:** https://www.linkedin.com/in/binu-chenthamarakshan-acca-ifrs-fmva-mba-nibm-cfm-cssbb-cpim-fpap-bida-ftip-40a4569a/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Binu, your group FP&A background in oil and gas caught my attention. I'm in finance in Dubai working toward FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** Group FP&A Controller level, ACCA. Oil & Gas/Shipping sector. Mutual: Adel Ansar.
@@ -385,7 +387,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Director Financial Affairs | Family Care Authority | Abu Dhabi
 - **Profile:** https://www.linkedin.com/in/ahmed-alshehhi-certifrs-acca-ii-730019166/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Ahmed, your financial planning and transformation background in UAE caught my attention. I'm in finance here working toward FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** Government sector FP&A Director. ACCA. Mutual: Anushka Setia. Abu Dhabi based — less direct for private sector roles but government finance is a large employer.
@@ -396,7 +398,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Associate Director — Finance & Accounting Advisory | KPMG Lower Gulf | Dubai
 - **Profile:** https://www.linkedin.com/in/karanjyot-singh-sethi-681a3151/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Karanjyot, your finance transformation and FP&A advisory work at KPMG caught my attention. I'm in finance in Dubai building toward FP&A and would love to connect.
 - **Their response:** —
 - **Notes:** KPMG advisory — sees inside many companies' FP&A functions. LinkedIn shows Follow button (2K followers) — can still connect. Mutual: Subodh, Anushka. Good for Q2 (do portfolio projects land with hiring managers?).
@@ -407,7 +409,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** CFO | Finance Director | Financial Controller | 25+ Years Hospitality | UAE
 - **Profile:** https://www.linkedin.com/in/nilesh-ghatwal-106446128/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Nilesh, 25 years of finance leadership in UAE is impressive. I'm a finance professional here making the move into FP&A. Would love to be in your network.
 - **Their response:** —
 - **Notes:** Very senior, hospitality sector. Mutual: Medulaj KV, GHAZANFAR ALI. Good long-game connection — if hiring ever opens, being in his network matters.
@@ -418,7 +420,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Financial Director | Americana Foods | Ex-Pepsico, Ex-Nestle | Dubai
 - **Profile:** https://www.linkedin.com/in/mortada-hammoud-9958549a/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Mortada, FMCG finance leadership across Americana, Pepsico and Nestle is impressive. I'm working toward FP&A in Dubai and would love to connect.
 - **Their response:** —
 - **Notes:** FMCG Finance Director — relevant sector. Americana is a major MENA FMCG player (fast food and food distribution). Mutual: Joseph George.
@@ -429,7 +431,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Commercial Finance Director — UAE | Live Nation Middle East | Dubai
 - **Profile:** https://www.linkedin.com/in/maaz-dastagir-4a418146/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Maaz, commercial finance at Live Nation Middle East sounds like a challenging environment. I'm making the move into FP&A in Dubai and would love to be in your network.
 - **Their response:** —
 - **Notes:** Commercial Finance Director at entertainment company. Mutual: Muhammed Rasheem. If responds, good Q1 ask.
@@ -440,7 +442,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Assistant Director Finance | FP&A | Big 4 | Dubai Integrated Economic Zones Authority
 - **Profile:** https://www.linkedin.com/in/shahab-ahmed-aca-cma-cia-18a7a724/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Shahab, Big 4 background into government FP&A in Dubai is an interesting path. I'm post-EY making the same transition into FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** EY/Big 4 background, now government sector FP&A. CMA (same as Ashnad's path). Real estate/asset management angle. Good peer for transition advice.
@@ -451,7 +453,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** CFO | UAE
 - **Profile:** https://www.linkedin.com/in/rohit-dhanuka-649b4a20/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Rohit, reaching out as a finance professional in Dubai working toward FP&A roles. Would love to be in your network.
 - **Their response:** —
 - **Notes:** CFO, UAE. Mutual: Jeff Landers, Subodh. Not much detail on current company — generic note is appropriate.
@@ -462,7 +464,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Finance Director | Head of Finance UAE & GCC | FP&A | Ex-Landmark Group, GMG Group, Future Group
 - **Profile:** https://www.linkedin.com/in/vishalt1507/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Veeshal, retail FP&A across Landmark and GMG is exactly the space I'm targeting. I'm in finance in Dubai building toward FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** VERY HIGH VALUE. Finance Director with direct experience at Landmark Group and GMG — two of Ashnad's target employers. Retail FP&A expert. Mutual: Zaynah, Tejaswini. If responds, ask Q1 and Q3. IIM Bangalore + CA — will appreciate directness.
@@ -473,7 +475,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Group Finance Director | CFO | M&A | FP&A | Board Advisor | Dubai
 - **Profile:** https://www.linkedin.com/in/syed-bilal-hasan/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Syed, your range across FP&A, M&A and board advisory caught my eye. I'm a finance professional in Dubai working toward FP&A. Would love to be in your network.
 - **Their response:** —
 - **Notes:** Group Finance Director/CFO level. Mutual: Amir Tantawi, Subodh. Senior connection.
@@ -484,7 +486,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Head of Finance | Former Treasury, FP&A & Financial Control Lead | UAE
 - **Profile:** https://www.linkedin.com/in/nitin-agarwal-47b5851b/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Nitin, your experience across treasury, FP&A and financial control is exactly the breadth I'm building toward. I'm in finance in Dubai moving into FP&A. Would love to connect.
 - **Their response:** —
 - **Notes:** Head of Finance. Mutual: Shafeeq, Rasha. Finance transformation + capital strategy background.
@@ -495,7 +497,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Finance | FP&A | Strategy | Risk Management | Transformation | Dubai
 - **Profile:** https://www.linkedin.com/in/sabah-saleem-a2957116/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Sabah, your mix of FP&A, strategy and transformation in Dubai caught my attention. I'm building toward FP&A here and would love to be in your network.
 - **Their response:** —
 - **Notes:** Broad FP&A + strategy + risk profile. Mutual: Zaynah, Ghaya Al Saleh CFA. Dubai-based.
@@ -506,7 +508,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Group CFO & COO | Diversified Holding Groups | Family Office | UAE, Qatar, KSA
 - **Profile:** https://www.linkedin.com/in/wajidcfodubai/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Wajid, group CFO and COO in one role is rare. I'm a finance professional in Dubai working toward FP&A roles. Would love to be in your network.
 - **Their response:** —
 - **Notes:** Very senior, diversified holding group + family office. FCMA. Mutual: Subodh, Jonathan Von Bock. Long-term network investment.
@@ -517,7 +519,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Director Finance | Strategic Finance Leader UAE & GCC | Dubai
 - **Profile:** https://www.linkedin.com/in/himanshu-malhotra-hm/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Himanshu, your finance leadership across UAE and GCC caught my attention. I'm in finance here building toward FP&A roles. Would love to connect.
 - **Their response:** —
 - **Notes:** Director Finance, UAE & GCC scope. Mutual: Zaynah, Anasua Bagchi. Good senior connection.
@@ -528,7 +530,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** Group CFO | Board Advisor | FMCG, F&B, Omnichannel Retail | UAE
 - **Profile:** https://www.linkedin.com/in/ca-hariprasad-nair-834ab442/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Hariprasad, group CFO experience across FMCG and retail in UAE is very relevant to the space I'm targeting. I'm making the move into FP&A here. Would love to connect.
 - **Their response:** —
 - **Notes:** Group CFO across FMCG, F&B and omnichannel retail — directly relevant sectors. 4K followers, Board Advisor. Mutual: Jonathan Von Bock. High-value connection for FMCG/retail FP&A roles.
@@ -539,7 +541,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 - **Role:** FP&A Analyst | Finance Manager | MIS | Financial Reporting | Dubai
 - **Profile:** https://www.linkedin.com/in/vassim-sha-530986a9/
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Invite note:** Hi Vassim, your FP&A work in Dubai caught my attention and we have quite a few mutual connections. I'm making the transition into FP&A here and would love to connect.
 - **Their response:** —
 - **Notes:** FP&A Analyst/Finance Manager level — 9 mutual connections and 3K followers. Good peer-level connection with high mutual overlap. Could lead to referrals.
@@ -551,7 +553,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 ### 1. Talha Sajjad — Synthify HR Solutions
 - **Contact:** talha.sajjad@synthify.ae
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Follow-up date:** 2026-09-06 (2 weeks)
 - **Message sent:**
   > Subject: CV | Financial Analyst / FP&A | Dubai
@@ -574,7 +576,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 ### 2. Hensa Bhatia — Fin-Storm
 - **Contact:** careers@fin-storm.com
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Follow-up date:** 2026-09-06 (2 weeks)
 - **Message sent:**
   > Subject: CV Submission | Financial Analyst / FP&A | Dubai | Muhammed Ashnad K
@@ -596,7 +598,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 ### 3. Nupur — Future Tense HR
 - **Contact:** nupur@futuretensehr.com
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Follow-up date:** 2026-09-06 (2 weeks)
 - **Message sent:**
   > Subject: CV | Financial Analyst / FP&A | Dubai
@@ -618,7 +620,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 ### 4. Maleek — Talent Source Consults
 - **Contact:** maleek@talentsourceconsults.com
 - **Date sent:** 2026-08-23
-- **Status:** 🟡 PENDING
+- **Status:** 🗄️ ARCHIVED (sent 2026-08, no reply logged by 2026-12-02)
 - **Follow-up date:** 2026-09-06 (2 weeks)
 - **Message sent:**
   > Subject: CV | Financial Analyst / FP&A | Dubai
@@ -640,7 +642,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 ### 5. Brian Casey — Cooper Fitch
 - **Contact:** brian.casey@cooperfitch.ae
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Follow-up date:** —
 - **Message sent:**
   > Subject: CV | Financial Analyst / FP&A | Dubai
@@ -663,7 +665,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 ### 6. Darius Dosieah — Robert Walters UAE
 - **Contact:** darius.dosieah@robertwalters.com
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Follow-up date:** —
 - **Message sent:**
   > Subject: CV | Financial Analyst / FP&A | Dubai
@@ -686,7 +688,7 @@ Théodore used "controlling" (European/French corporate term). UAE mostly uses "
 ### 7. Morgan Tull — Hays UAE
 - **Contact:** morgan.tull@hays.com
 - **Date sent:** —
-- **Status:** ⬜ NOT YET SENT
+- **Status:** 🗄️ ARCHIVED (not sent, dropped in 2026-12-02 fresh start, draft kept)
 - **Follow-up date:** —
 - **Message sent:**
   > Subject: CV | Financial Analyst / FP&A | Dubai
